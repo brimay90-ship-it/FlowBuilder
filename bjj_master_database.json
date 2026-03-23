@@ -1,0 +1,5659 @@
+[
+  {
+    "name": "Rear naked choke",
+    "aka": [
+      "RNC",
+      "mata le\u00e3o",
+      "lion killer",
+      "sleeper hold"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Back mount",
+      "Rear mount",
+      "Turtle top"
+    ],
+    "common_setups": [
+      "Seatbelt grip \u2192 arm under chin \u2192 second hand clasps bicep",
+      "Body triangle \u2192 reach under chin from seatbelt",
+      "Turtle roll \u2192 hooks in \u2192 finish",
+      "Arm drag to back \u2192 hooks in \u2192 choke"
+    ],
+    "primary_counters": [
+      "Chin tuck and grip the choking arm",
+      "Back escape \u2014 hip escape + seat belt strip",
+      "Roll opponent over and come to guard"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "MMA",
+      "Self-defense"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Gordon Ryan",
+      "Roger Gracie"
+    ],
+    "related_techniques": [
+      "Back mount",
+      "Body triangle",
+      "Bow and arrow choke",
+      "Arm triangle"
+    ],
+    "notes": "The highest-percentage submission in MMA and no-gi BJJ. Blood choke targeting carotid arteries \u2014 unconsciousness in 3\u20135 seconds if properly applied. The non-choking arm's elbow must align with the opponent's chin centerline.",
+    "id": 1
+  },
+  {
+    "name": "Guillotine choke",
+    "aka": [
+      "Mae hadaka jime",
+      "front choke",
+      "high elbow guillotine (HEG)",
+      "arm-in guillotine (AIG)"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Standing",
+      "Closed guard",
+      "Half guard",
+      "Sprawl",
+      "Turtle top"
+    ],
+    "common_setups": [
+      "Opponent shoots double \u2192 snap head down \u2192 arm under chin \u2192 guard pull",
+      "Seated guard \u2192 opponent postures \u2192 reach arm under chin",
+      "Arm-in variant: opponent's arm trapped alongside neck",
+      "High elbow finish: elbow drives straight up rather than across body"
+    ],
+    "primary_counters": [
+      "Posture up and stack",
+      "Step to the trapped arm's side and drive hips through",
+      "Von Flue choke counter (if arm-in)",
+      "Duck under and spin to back"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Beginner",
+    "style_association": [
+      "MMA",
+      "Wrestling-base BJJ",
+      "10th Planet"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Renzo Gracie",
+      "Tony Ferguson"
+    ],
+    "related_techniques": [
+      "Von Flue choke",
+      "Arm-in guillotine",
+      "Anaconda choke",
+      "D'Arce choke",
+      "Closed guard"
+    ],
+    "notes": "Can be blood or air choke depending on grip placement. High elbow guillotine is the modern standard \u2014 elbow points skyward to compress carotid. Arm-in variant is harder to defend but requires different mechanics. Extremely common in MMA.",
+    "id": 2
+  },
+  {
+    "name": "Arm-in guillotine",
+    "aka": [
+      "AIG",
+      "arm-in ezekiel variant",
+      "modified guillotine"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Standing",
+      "Closed guard",
+      "Half guard",
+      "Sprawl"
+    ],
+    "common_setups": [
+      "Opponent's arm trapped inside the choke alongside the neck",
+      "Transition from standard guillotine when opponent defends by tucking arm in",
+      "Front headlock with arm trapped \u2014 pull guard to finish"
+    ],
+    "primary_counters": [
+      "Step to choking arm side \u2014 reduces pressure significantly",
+      "Von Flue is NOT applicable here (arm is inside)",
+      "Spin to back"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "MMA",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Neil Melanson"
+    ],
+    "related_techniques": [
+      "Guillotine choke",
+      "Anaconda choke",
+      "10-finger guillotine"
+    ],
+    "notes": "Trapping the arm inside makes the standard step-to-the-side defense ineffective. Requires more of a squeeze/crunch mechanic than the standard HEG. Often higher percentage from guard pull situations.",
+    "id": 3
+  },
+  {
+    "name": "Anaconda choke",
+    "aka": [
+      "Arm-in front headlock choke",
+      "anaconda"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Turtle top",
+      "Front headlock",
+      "North-south"
+    ],
+    "common_setups": [
+      "Front headlock \u2192 thread arm under opponent's armpit \u2192 gable grip \u2192 roll over shoulder",
+      "Opponent turtles \u2192 reach arm under armpit \u2192 secure neck \u2192 roll",
+      "Transition from D'Arce when opponent defends by turning away"
+    ],
+    "primary_counters": [
+      "Posture and walk away before grip is secured",
+      "Roll into the choke to reverse position",
+      "Hand fight to prevent the arm thread"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "No-gi sport BJJ"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Marcelo Garcia",
+      "Dean Lister"
+    ],
+    "related_techniques": [
+      "D'Arce choke",
+      "Guillotine choke",
+      "Peruvian necktie",
+      "Turtle top"
+    ],
+    "notes": "Distinguished from D'Arce by which side the arm threads \u2014 Anaconda threads under the near armpit and rolls over the shoulder. Requires a forward roll to finish. Sets up Peruvian necktie as an alternative.",
+    "id": 4
+  },
+  {
+    "name": "D'Arce choke",
+    "aka": [
+      "Brabo choke",
+      "no-gi arm triangle",
+      "D'Arce"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Turtle top",
+      "Front headlock",
+      "Half guard top",
+      "Side control top"
+    ],
+    "common_setups": [
+      "Half guard top \u2192 underhook \u2192 thread arm under neck from outside",
+      "Front headlock \u2192 arm threads under neck and through armpit",
+      "Side control \u2192 far arm trapped \u2192 thread choking arm"
+    ],
+    "primary_counters": [
+      "Post on the mat before grip is secured",
+      "Granby roll escape",
+      "Walk hips away and come to knees"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "No-gi sport BJJ",
+      "Wrestling-base BJJ",
+      "Danaher Death Squad"
+    ],
+    "notable_practitioners": [
+      "Joe D'Arce",
+      "Gordon Ryan",
+      "Garry Tonon"
+    ],
+    "related_techniques": [
+      "Anaconda choke",
+      "Arm triangle",
+      "Head and arm choke",
+      "Half guard top"
+    ],
+    "notes": "Named after Joe D'Arce who popularized it. Thread direction is opposite to Anaconda \u2014 arm goes under the neck from the outside. Does not require a roll to finish, making it generally higher percentage than Anaconda in top positions.",
+    "id": 5
+  },
+  {
+    "name": "Triangle choke",
+    "aka": [
+      "Sankaku jime",
+      "front triangle",
+      "tri"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Closed guard",
+      "Open guard",
+      "Mount",
+      "Back mount",
+      "Side control"
+    ],
+    "common_setups": [
+      "Closed guard \u2192 push one arm across \u2192 leg over shoulder \u2192 lock triangle",
+      "Spider guard \u2192 pull one arm \u2192 shoot triangle",
+      "Mount \u2192 reach for armbar \u2192 opponent pulls arm \u2192 transition to triangle",
+      "Arm drag \u2192 opponent pushes back \u2192 shoot leg over shoulder"
+    ],
+    "primary_counters": [
+      "Stack and posture \u2014 drive opponent onto their shoulders",
+      "Grab the pants leg / belt and walk hips around",
+      "Tuck chin and pull trapped arm across body"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Sport BJJ",
+      "IBJJF",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "BJ Penn",
+      "Fabricio Werdum"
+    ],
+    "related_techniques": [
+      "Armbar from triangle",
+      "Omoplata",
+      "Closed guard",
+      "Stack pass",
+      "Rear triangle"
+    ],
+    "notes": "Legs form a figure-four around the opponent's neck and one arm. The trapped arm's shoulder provides the carotid compression on one side, the thigh on the other. Cutting the angle is critical \u2014 hips must be off to the side of the trapped arm.",
+    "id": 6
+  },
+  {
+    "name": "Rear triangle choke",
+    "aka": [
+      "Back triangle",
+      "sankaku jime from back"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Back mount",
+      "Rear mount"
+    ],
+    "common_setups": [
+      "Back mount \u2192 opponent removes hook \u2192 throw leg over shoulder and lock triangle",
+      "Seatbelt \u2192 transition when RNC is defended",
+      "Body triangle \u2192 replace leg on shoulder side with triangle"
+    ],
+    "primary_counters": [
+      "Immediately replace the hook before triangle locks",
+      "Posture up and drive forward",
+      "Grip the leg and stack"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Advanced",
+    "style_association": [
+      "No-gi sport BJJ",
+      "Danaher Death Squad"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "John Danaher",
+      "Craig Jones"
+    ],
+    "related_techniques": [
+      "Rear naked choke",
+      "Back mount",
+      "Body triangle",
+      "Armbar from back"
+    ],
+    "notes": "Highly underutilized from back mount. Forces the opponent to deal with a second submission threat when defending RNC. Can be transitioned to armbar or omoplata if triangle is defended.",
+    "id": 7
+  },
+  {
+    "name": "Bow and arrow choke",
+    "aka": [
+      "Yumi jime",
+      "bow and arrow"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Back mount gi",
+      "Turtle top gi"
+    ],
+    "common_setups": [
+      "Back mount \u2192 cross collar grip \u2192 reach for near leg pants grip \u2192 extend body",
+      "Turtle \u2192 collar drag \u2192 take back \u2192 establish bow and arrow",
+      "Clock choke attempt \u2192 opponent turtles \u2192 transition to bow and arrow"
+    ],
+    "primary_counters": [
+      "Block the collar grip immediately from back mount",
+      "Chin tuck and two-on-one the choking arm",
+      "Come to knees and hand fight the collar"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition",
+      "Gracie Barra"
+    ],
+    "notable_practitioners": [
+      "Roger Gracie",
+      "Bernardo Faria",
+      "Romulo Barral"
+    ],
+    "related_techniques": [
+      "Rear naked choke",
+      "Clock choke",
+      "Back mount gi",
+      "Collar choke"
+    ],
+    "notes": "One of the highest-percentage gi submissions. The pants grip at the knee amplifies the choke by twisting the opponent's spine while the collar cuts the carotid. Works when opponent is face-up or face-down.",
+    "id": 8
+  },
+  {
+    "name": "Clock choke",
+    "aka": [
+      "Tokei jime",
+      "rolling clock choke"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Turtle top gi",
+      "Side control gi"
+    ],
+    "common_setups": [
+      "Opponent turtles \u2192 cross collar grip \u2192 walk around head like clock hands \u2192 pressure down",
+      "Side control \u2192 transition to turtle \u2192 establish collar grip \u2192 walk",
+      "Guard pass to turtle \u2192 immediate collar grab"
+    ],
+    "primary_counters": [
+      "Immediately sit out or granby before grip secured",
+      "Grab the choking arm and create space",
+      "Roll away and come to guard"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "Traditional BJJ",
+      "Judo base BJJ"
+    ],
+    "notable_practitioners": [
+      "Kron Gracie",
+      "Kyra Gracie",
+      "Ryo Chonan"
+    ],
+    "related_techniques": [
+      "Bow and arrow choke",
+      "Turtle position",
+      "Back take from turtle"
+    ],
+    "notes": "Walk perpendicular to opponent's spine while driving the cross-collar grip into the mat. The name comes from the circular walking motion. Often sets up back take if opponent defends by sitting out.",
+    "id": 9
+  },
+  {
+    "name": "Baseball bat choke",
+    "aka": [
+      "Baseball choke",
+      "cross-grip collar choke"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Side control gi",
+      "Mount gi",
+      "North-south gi",
+      "Knee on belly gi"
+    ],
+    "common_setups": [
+      "Side control \u2192 both hands grip collar in baseball bat orientation \u2192 swing hips over head",
+      "North-south \u2192 establish double collar grip \u2192 pull opponent into choke",
+      "Knee on belly \u2192 establish grip \u2192 transition over head"
+    ],
+    "primary_counters": [
+      "Block the second hand from establishing the grip",
+      "Bridge and roll before hips are swung over",
+      "Grab the arms and prevent the hip swing"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Caio Terra",
+      "Paulo Miyao",
+      "Lucas Lepri"
+    ],
+    "related_techniques": [
+      "Bread cutter choke",
+      "Paper cutter choke",
+      "Side control gi"
+    ],
+    "notes": "Both thumbs point in the same direction, like gripping a baseball bat. The finishing mechanics involve swinging hips over the opponent's head while pulling the collar. Can be finished from north-south without the hip swing.",
+    "id": 10
+  },
+  {
+    "name": "Ezekiel choke",
+    "aka": [
+      "Sode guruma jime",
+      "sleeve choke",
+      "gi Ezekiel",
+      "no-gi Ezekiel"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Mount",
+      "Guard",
+      "Side control",
+      "Half guard top"
+    ],
+    "common_setups": [
+      "Mount \u2192 thread sleeve through opponent's collar \u2192 grab own sleeve \u2192 squeeze",
+      "No-gi: forearm blade across throat \u2192 opposite hand grips choking wrist \u2192 squeeze",
+      "Guard bottom: Ezekiel from closed guard when opponent's posture is broken"
+    ],
+    "primary_counters": [
+      "Frame against the elbow and create distance",
+      "Grab the sleeve grip and strip it",
+      "Bridge and roll before submission tightens"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Sport BJJ",
+      "Self-defense",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Ezekiel Paraguass\u00fa",
+      "Bernardo Faria",
+      "Keenan Cornelius"
+    ],
+    "related_techniques": [
+      "Mount position",
+      "Arm triangle",
+      "Side control"
+    ],
+    "notes": "Named after Brazilian national judo champion Ezekiel Paraguass\u00fa. Unique in that it can be applied from inside closed guard (bottom player choking the top player). The no-gi version uses the forearm blade across the throat.",
+    "id": 11
+  },
+  {
+    "name": "Loop choke",
+    "aka": [
+      "Collar drag choke",
+      "loop"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Closed guard gi",
+      "Open guard gi",
+      "Standing gi"
+    ],
+    "common_setups": [
+      "Collar drag motion \u2192 pull collar while stepping to side \u2192 loop around neck",
+      "Standing \u2192 opponent reaches \u2192 loop collar over head",
+      "Open guard \u2192 opponent postures \u2192 establish collar loop"
+    ],
+    "primary_counters": [
+      "Posture up immediately when collar is grabbed",
+      "Two-on-one the gripping arm",
+      "Step to the collar grip side"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "Collar-sleeve guard systems"
+    ],
+    "notable_practitioners": [
+      "Caio Terra",
+      "Michael Langhi",
+      "Cobrinha"
+    ],
+    "related_techniques": [
+      "Collar drag",
+      "Closed guard gi",
+      "Spider guard"
+    ],
+    "notes": "The collar creates a loop around the neck \u2014 pulling the lapel tightens the noose. Often catches opponents who are used to posturing up against standard collar grips. Works well as a reaction to posturing attempts.",
+    "id": 12
+  },
+  {
+    "name": "Von Flue choke",
+    "aka": [
+      "Von Flue",
+      "VF choke"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Side control top",
+      "Sprawl"
+    ],
+    "common_setups": [
+      "Side control \u2192 opponent attacks arm-in guillotine \u2192 flatten out \u2192 drive shoulder into neck",
+      "Sprawl \u2192 opponent locks guillotine \u2192 post on mat \u2192 shoulder into carotid"
+    ],
+    "primary_counters": [
+      "Use standard guillotine, not arm-in, to prevent this counter",
+      "Release guillotine and recover guard",
+      "Switch to headlock position"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Advanced",
+    "style_association": [
+      "MMA",
+      "No-gi submission wrestling"
+    ],
+    "notable_practitioners": [
+      "Jason Von Flue",
+      "Josh Thomson"
+    ],
+    "related_techniques": [
+      "Guillotine choke",
+      "Arm-in guillotine",
+      "Side control",
+      "Sprawl"
+    ],
+    "notes": "A counter to the arm-in guillotine. When opponent locks an arm-in guillotine from bottom, top player flattens out and drives the point of their shoulder into the opponent's carotid. The opponent's own grip tightens the choke on themselves.",
+    "id": 13
+  },
+  {
+    "name": "Peruvian necktie",
+    "aka": [
+      "Peruvian necktie"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Front headlock",
+      "Turtle top"
+    ],
+    "common_setups": [
+      "Front headlock \u2192 thread arm under armpit like anaconda \u2192 step leg over back \u2192 pull up",
+      "Anaconda grip established \u2192 step leg over back \u2192 rotate and crank",
+      "Opponent turtles \u2192 lock front headlock \u2192 swing leg over"
+    ],
+    "primary_counters": [
+      "Fight the front headlock before it is established",
+      "Roll toward opponent before leg steps over",
+      "Posture up and drive forward"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "No-gi submission wrestling",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Tony Ferguson",
+      "Eddie Bravo",
+      "Eddie Cummings"
+    ],
+    "related_techniques": [
+      "Anaconda choke",
+      "D'Arce choke",
+      "Guillotine choke",
+      "Japanese necktie"
+    ],
+    "notes": "Combines elements of the anaconda with a leg-over-the-back finish, creating both choke and neck crank pressure. Classified as high risk because it loads the cervical spine. Tap early \u2014 injury can occur before pain in some cases.",
+    "id": 14
+  },
+  {
+    "name": "Japanese necktie",
+    "aka": [
+      "Twister side control choke",
+      "Japanese necktie"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Turtle top",
+      "Front headlock"
+    ],
+    "common_setups": [
+      "Turtle top \u2192 front headlock \u2192 step leg across back \u2192 fall to side and crank",
+      "Transition from guillotine attempt when opponent turtles",
+      "Anaconda grip \u2192 leg over back \u2192 fall away rather than forward"
+    ],
+    "primary_counters": [
+      "Hand fight the headlock setup",
+      "Sit out immediately",
+      "Post foot and stand before leg steps over"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "No-gi submission wrestling",
+      "10th Planet"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Tony Ferguson"
+    ],
+    "related_techniques": [
+      "Peruvian necktie",
+      "Anaconda choke",
+      "Twister"
+    ],
+    "notes": "Related to Peruvian necktie but fallen to the opposite side. Has elements of neck crank and is considered high-risk. Some rulesets restrict or ban due to cervical spine loading.",
+    "id": 15
+  },
+  {
+    "name": "North-south choke",
+    "aka": [
+      "NS choke",
+      "kata gatame variant"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "North-south position",
+      "Side control"
+    ],
+    "common_setups": [
+      "North-south \u2192 swim near arm under neck \u2192 gable grip or S-grip \u2192 squeeze chest to chest",
+      "Transition from side control by walking to NS",
+      "Kimura attempt \u2192 opponent defends \u2192 transition to NS choke"
+    ],
+    "primary_counters": [
+      "Frame under chin before position is established",
+      "Bridge and granby roll",
+      "Walk hips out and recover guard"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "No-gi sport BJJ",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Gordon Ryan",
+      "Neil Melanson"
+    ],
+    "related_techniques": [
+      "North-south position",
+      "Kimura",
+      "Arm triangle",
+      "D'Arce choke"
+    ],
+    "notes": "The arm threading under the neck combined with body weight creates the choke. Chest-to-chest pressure is essential \u2014 the opponent's shoulder does the work on one side of the neck. Often set up from kimura attempts.",
+    "id": 16
+  },
+  {
+    "name": "Arm triangle choke",
+    "aka": [
+      "Head and arm choke",
+      "kata gatame",
+      "arm triangle"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Mount",
+      "Side control",
+      "Half guard top"
+    ],
+    "common_setups": [
+      "Mount \u2192 push one arm across face \u2192 drop head to mat on trapped arm side \u2192 triangle with arms",
+      "Side control \u2192 swim arm under neck \u2192 trap arm across face \u2192 walk to mount side",
+      "Half guard \u2192 underhook battle \u2192 thread arm under neck"
+    ],
+    "primary_counters": [
+      "Keep arms close to body \u2014 never let one arm get isolated",
+      "Bridge and roll toward the trapped arm",
+      "Posture and pull arm free before the triangle locks"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Traditional BJJ",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Roger Gracie",
+      "Rickson Gracie",
+      "Demian Maia"
+    ],
+    "related_techniques": [
+      "Triangle choke",
+      "Mount position",
+      "D'Arce choke",
+      "Anaconda choke"
+    ],
+    "notes": "The arm triangle is the arm-based version of the triangle \u2014 the trapped arm's shoulder provides one side of the choke and the arm triangle provides the other. Must move to the non-trapped arm side to finish efficiently.",
+    "id": 17
+  },
+  {
+    "name": "Paper cutter choke",
+    "aka": [
+      "Paper cutter",
+      "modified cross collar"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Side control gi",
+      "Half guard top gi"
+    ],
+    "common_setups": [
+      "Side control \u2192 far collar deep grip \u2192 near collar shallow grip \u2192 scissor hands",
+      "Half guard top \u2192 underhook side \u2192 far collar \u2192 near lapel \u2192 scissor finish",
+      "Knee on belly \u2192 drop to side control \u2192 establish paper cutter grips"
+    ],
+    "primary_counters": [
+      "Block the deep collar grip",
+      "Bridge and roll before grips established",
+      "Chin tuck aggressively"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Bernardo Faria",
+      "Xande Ribeiro"
+    ],
+    "related_techniques": [
+      "Baseball bat choke",
+      "Bread cutter choke",
+      "Side control gi"
+    ],
+    "notes": "Both hands grip the collar in a scissoring action \u2014 one deep, one shallow \u2014 and the cutting motion of the hands creates the choke. Very effective when the opponent is defending other attacks and their collar is accessible.",
+    "id": 18
+  },
+  {
+    "name": "Bread cutter choke",
+    "aka": [
+      "Bread cutter",
+      "modified gi choke"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Side control gi",
+      "Mount gi",
+      "Half guard top gi"
+    ],
+    "common_setups": [
+      "Side control \u2192 far hand cross collar \u2192 near hand blade of wrist across neck \u2192 squeeze",
+      "Mount \u2192 same grips as paper cutter but with more body weight",
+      "Transition from failed baseball bat choke"
+    ],
+    "primary_counters": [
+      "Wrist control before blade is established",
+      "Bridging to create space",
+      "Chin tuck"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ"
+    ],
+    "notable_practitioners": [
+      "Keenan Cornelius",
+      "Caio Terra"
+    ],
+    "related_techniques": [
+      "Paper cutter choke",
+      "Baseball bat choke",
+      "Side control gi"
+    ],
+    "notes": "The blade of the wrist acts as a cutting edge across the carotid while the deep collar grip reinforces the pressure. Less common than paper cutter but effective when opponent is defending with chin down.",
+    "id": 19
+  },
+  {
+    "name": "Twister",
+    "aka": [
+      "Twister choke",
+      "rodillo"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "ADCC / Submission only",
+    "gi_nogi": "Both",
+    "body_target": "Spine",
+    "position_entered_from": [
+      "Truck position",
+      "Twister hook position"
+    ],
+    "common_setups": [
+      "Truck position \u2192 establish twister hooks \u2192 reach over shoulder for chin \u2192 crank",
+      "Back mount \u2192 transition to truck \u2192 twister hooks \u2192 finish",
+      "Wrestler's guillotine drill \u2192 twister entry"
+    ],
+    "primary_counters": [
+      "Never allow the truck position to be established",
+      "Hand fight the over-shoulder grip",
+      "Immediately defend before hooks are set"
+    ],
+    "risk_level": "High",
+    "skill_level": "Elite",
+    "style_association": [
+      "10th Planet system",
+      "Eddie Bravo system"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Shinya Aoki",
+      "Ryan Hall"
+    ],
+    "related_techniques": [
+      "Truck position",
+      "Back mount",
+      "Peruvian necktie",
+      "Truck roll"
+    ],
+    "notes": "Spinal rotation submission \u2014 not purely a choke but involves twisting the spine while applying chin pressure. Illegal in IBJJF as a spinal lock. Eddie Bravo famously submitted Royler Gracie with this at ADCC 2003. Very rare in high-level competition.",
+    "id": 20
+  },
+  {
+    "name": "Gogoplata",
+    "aka": [
+      "Gogoplata",
+      "shin choke"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Rubber guard",
+      "Guard bottom",
+      "Inverted guard"
+    ],
+    "common_setups": [
+      "Rubber guard \u2192 mission control \u2192 New York \u2192 shoot shin across throat \u2192 pull head down",
+      "Closed guard \u2192 extreme flexibility \u2192 shoot shin across \u2192 pull head",
+      "Inverted guard \u2192 opponent passes \u2192 roll and shoot leg"
+    ],
+    "primary_counters": [
+      "Posture up aggressively before shin reaches throat",
+      "Stack opponent",
+      "Strip the shin grip and smash pass"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "10th Planet system",
+      "Rubber guard system"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Shinya Aoki",
+      "Nick Diaz"
+    ],
+    "related_techniques": [
+      "Rubber guard",
+      "Mission control",
+      "Triangle choke",
+      "Omoplata"
+    ],
+    "notes": "Requires exceptional hip flexibility to execute consistently. The shin bone presses across the carotid arteries. More of a positional system endpoint (rubber guard) than a standalone technique. Rarely seen in competition due to flexibility requirements.",
+    "id": 21
+  },
+  {
+    "name": "Collar choke",
+    "aka": [
+      "Cross collar choke",
+      "Juji jime",
+      "X-choke",
+      "lapel choke"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Closed guard gi",
+      "Mount gi",
+      "Back mount gi"
+    ],
+    "common_setups": [
+      "Closed guard \u2192 break posture \u2192 deep cross grip \u2192 second hand deep grip \u2192 pull and crunch",
+      "Mount \u2192 establish deep collar grips \u2192 sit up and pull \u2192 squeeze elbows together",
+      "Back mount \u2192 reach for cross collar \u2192 second hand reinforces \u2192 squeeze"
+    ],
+    "primary_counters": [
+      "Posture up immediately to deny collar access",
+      "Two-on-one grip strip",
+      "Chin tuck aggressively and bridge"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Traditional BJJ",
+      "Gi sport BJJ",
+      "Gracie academy"
+    ],
+    "notable_practitioners": [
+      "Roger Gracie",
+      "Rickson Gracie",
+      "Royler Gracie"
+    ],
+    "related_techniques": [
+      "Bow and arrow choke",
+      "Loop choke",
+      "Closed guard gi",
+      "Mount gi"
+    ],
+    "notes": "One of the foundational gi submissions. Both hands grip inside the collar with thumbs pointing in. Pulling the elbows toward the mat while crunching forward creates the choke. Roger Gracie won multiple world titles finishing with this from mount.",
+    "id": 22
+  },
+  {
+    "name": "Wrist lock (choke variant)",
+    "aka": [
+      "Omoplata choke transition"
+    ],
+    "category": "Submission",
+    "subcategory": "Choke",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Neck",
+    "position_entered_from": [
+      "Triangle choke",
+      "Guard bottom"
+    ],
+    "common_setups": [
+      "Triangle locked \u2192 opponent tucks chin \u2192 shoot arm over opposite shoulder for armbar \u2192 transition to choke component"
+    ],
+    "primary_counters": [
+      "Tap to the triangle before secondary attacks are needed",
+      "Posture and stack"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Sport BJJ"
+    ],
+    "notable_practitioners": [],
+    "related_techniques": [
+      "Triangle choke",
+      "Armbar"
+    ],
+    "notes": "More of a transitional finish than a standalone technique. Used when the primary triangle is defended with a strong chin tuck.",
+    "id": 23
+  },
+  {
+    "name": "Armbar",
+    "aka": [
+      "Juji gatame",
+      "cross armbar",
+      "straight armbar",
+      "hyperextension"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Elbow",
+    "position_entered_from": [
+      "Guard bottom",
+      "Mount",
+      "Side control",
+      "Back mount",
+      "Standing"
+    ],
+    "common_setups": [
+      "Guard \u2192 push arm across \u2192 leg over head \u2192 hips up \u2192 extend",
+      "Mount \u2192 step over head \u2192 control arm \u2192 fall back",
+      "Side control \u2192 near arm isolated \u2192 step over and fall",
+      "Armbar from back: opponent defends RNC with straight arm"
+    ],
+    "primary_counters": [
+      "Stack and posture up \u2192 walk around",
+      "Hitchhiker escape: roll toward thumb and spin",
+      "Grab own lapel or hand to delay \u2192 turn into opponent"
+    ],
+    "risk_level": "High",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Judo base BJJ",
+      "Sport BJJ"
+    ],
+    "notable_practitioners": [
+      "Ronda Rousey",
+      "Fabricio Werdum",
+      "Rodolfo Vieira"
+    ],
+    "related_techniques": [
+      "Triangle choke",
+      "Omoplata",
+      "Kimura",
+      "Guard bottom",
+      "Mount"
+    ],
+    "notes": "The most fundamental joint lock in BJJ. Hyperextends the elbow joint. Hips must be on the elbow side of the arm \u2014 not the wrist. Thumbs pointing up = arm is in. Flying armbar is a high-risk high-reward standing variation. Tap before full extension \u2014 elbow pops fast.",
+    "id": 24
+  },
+  {
+    "name": "Kimura",
+    "aka": [
+      "Gyaku ude garami",
+      "figure-four shoulder lock",
+      "chicken wing (in wrestling)"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Shoulder",
+    "position_entered_from": [
+      "Guard bottom",
+      "Side control top",
+      "North-south",
+      "Back mount",
+      "Half guard top"
+    ],
+    "common_setups": [
+      "Guard \u2192 opponent posts arm \u2192 figure-four grip \u2192 sit up and rotate arm behind back",
+      "Side control \u2192 near arm isolated \u2192 figure-four \u2192 walk toward head",
+      "North-south \u2192 both hands on near arm \u2192 figure-four \u2192 rotate",
+      "Kimura trap: half guard top \u2192 opponent bridges \u2192 lock figure-four \u2192 sweep or submit"
+    ],
+    "primary_counters": [
+      "Grab own belt or thigh immediately when isolated (kimura defense grip)",
+      "Roll through toward opponent",
+      "Posture and pull elbow down before figure-four is locked"
+    ],
+    "risk_level": "High",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Wrestling-base BJJ",
+      "Half guard systems"
+    ],
+    "notable_practitioners": [
+      "Masahiko Kimura",
+      "Gordon Ryan",
+      "Marcelo Garcia"
+    ],
+    "related_techniques": [
+      "Americana",
+      "Omoplata",
+      "North-south choke",
+      "Half guard top",
+      "Kimura trap system"
+    ],
+    "notes": "Named after Masahiko Kimura who submitted H\u00e9lio Gracie in 1951. Internal shoulder rotation submission. Finish: figure-four grip, drive elbow toward head, rotate hand toward the back. The kimura grip is foundational to many modern systems \u2014 it controls the arm for both submissions and positional transitions.",
+    "id": 25
+  },
+  {
+    "name": "Americana",
+    "aka": [
+      "Ude garami",
+      "figure-four shoulder lock (external)",
+      "V1 armlock"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Shoulder",
+    "position_entered_from": [
+      "Mount",
+      "Side control top",
+      "Half guard top"
+    ],
+    "common_setups": [
+      "Mount \u2192 push arm to mat at 90 degrees \u2192 figure-four \u2192 sweep arm toward their hip",
+      "Side control \u2192 near arm isolated on mat \u2192 figure-four \u2192 rotate toward feet",
+      "Half guard top \u2192 flatten opponent \u2192 near arm \u2192 figure-four"
+    ],
+    "primary_counters": [
+      "Keep elbows glued to body \u2014 never let arm go flat",
+      "Grab your own lapel or hand before figure-four is locked",
+      "Bridge and roll to relieve pressure"
+    ],
+    "risk_level": "High",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Traditional BJJ",
+      "Self-defense",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Royce Gracie",
+      "Demian Maia"
+    ],
+    "related_techniques": [
+      "Kimura",
+      "Armbar",
+      "Mount position",
+      "Side control"
+    ],
+    "notes": "External shoulder rotation \u2014 opposite direction to kimura. Classic beginner technique but effective at all levels when opponent's arm is flat on the mat. The arm must form an L-shape (90 degrees at elbow) for proper mechanics. Often transitions to kimura if opponent rolls.",
+    "id": 26
+  },
+  {
+    "name": "Omoplata",
+    "aka": [
+      "Ashi sankaku garami",
+      "shoulder from guard",
+      "omoplata"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Shoulder",
+    "position_entered_from": [
+      "Guard bottom",
+      "Spider guard",
+      "Inverted guard",
+      "Triangle attempt"
+    ],
+    "common_setups": [
+      "Spider guard \u2192 pull one arm \u2192 shoot leg over shoulder",
+      "Triangle attempt defended \u2192 turn to side and swing leg over",
+      "Butterfly guard \u2192 opponent underhooks \u2192 sit out and omoplata",
+      "Closed guard \u2192 one arm isolated \u2192 swing leg over shoulder"
+    ],
+    "primary_counters": [
+      "Roll forward before sitting out",
+      "Posture up and stack before leg clears the arm",
+      "Stand up out of omoplata"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Sport BJJ",
+      "Guard systems",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Cobrinha",
+      "Rafael Mendes",
+      "Rubens Charles"
+    ],
+    "related_techniques": [
+      "Triangle choke",
+      "Armbar",
+      "Spider guard",
+      "Gogoplata",
+      "Sweep from omoplata"
+    ],
+    "notes": "Leg traps the opponent's arm behind them and shoulder lock is applied by sitting up and driving their wrist toward their hip. Highly versatile \u2014 functions as a sweep, submission, and back take entry. If opponent rolls forward, follow into the roll and maintain control to take the back.",
+    "id": 27
+  },
+  {
+    "name": "Wrist lock",
+    "aka": [
+      "Kote gaeshi",
+      "wristlock",
+      "Z-lock"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All (restricted in some IBJJF divisions)",
+    "gi_nogi": "Both",
+    "body_target": "Wrist",
+    "position_entered_from": [
+      "Guard bottom",
+      "Mount",
+      "Side control",
+      "Standing"
+    ],
+    "common_setups": [
+      "Any grip \u2014 bend wrist inward (toward forearm) beyond natural range",
+      "Spider guard \u2192 bend the foot-controlled wrist",
+      "Mount \u2192 opponent pushes on face \u2192 grab the pushing hand and bend"
+    ],
+    "primary_counters": [
+      "Keep wrists straight and never post with a bent wrist",
+      "Tuck chin and pull arm to body immediately",
+      "Release the pushing frame"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Sport BJJ",
+      "Judo base BJJ"
+    ],
+    "notable_practitioners": [
+      "Caio Terra",
+      "Paulo Miyao",
+      "Keenan Cornelius"
+    ],
+    "related_techniques": [
+      "Armbar",
+      "Kimura",
+      "Spider guard"
+    ],
+    "notes": "Illegal at white belt in IBJJF \u2014 allowed from blue belt up. Can happen accidentally when opponent posts on a bent wrist. Highly effective as a counter to frames and pushes. Injury occurs extremely fast \u2014 must know to tap early. Sometimes applied opportunistically from spider guard.",
+    "id": 28
+  },
+  {
+    "name": "Straight armlock",
+    "aka": [
+      "Ude garami straight",
+      "standing armbar",
+      "Americana straight"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Elbow",
+    "position_entered_from": [
+      "Standing",
+      "Side control",
+      "Guard bottom"
+    ],
+    "common_setups": [
+      "Grip opponent's arm at wrist and push straight elbow hyperextension upward",
+      "Sprawl \u2192 opponent shoots single \u2192 straighten arm \u2192 hyperextend over thigh"
+    ],
+    "primary_counters": [
+      "Bend the elbow immediately",
+      "Spin to face opponent",
+      "Duck under"
+    ],
+    "risk_level": "High",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "Self-defense",
+      "Judo"
+    ],
+    "notable_practitioners": [
+      "Bas Rutten"
+    ],
+    "related_techniques": [
+      "Armbar",
+      "Kimura",
+      "Americana"
+    ],
+    "notes": "Straight arm hyperextension in any plane. Less common as a standalone submission but appears as a counter to wrestling shots and in clinch situations.",
+    "id": 29
+  },
+  {
+    "name": "Shoulder lock (tarikoplata)",
+    "aka": [
+      "Tarikoplata",
+      "mounted omoplata",
+      "shoulder lock top"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Shoulder",
+    "position_entered_from": [
+      "Side control",
+      "Mount",
+      "Back mount"
+    ],
+    "common_setups": [
+      "Side control \u2192 arm isolated \u2192 thread leg over arm like omoplata from top \u2192 sit up and torque",
+      "Mount \u2192 opponent defends with framing arm \u2192 leg over arm \u2192 tarikoplata lock"
+    ],
+    "primary_counters": [
+      "Keep elbows in and never let arm straighten",
+      "Grab own leg to prevent the leg thread"
+    ],
+    "risk_level": "High",
+    "skill_level": "Elite",
+    "style_association": [
+      "Modern no-gi sport BJJ"
+    ],
+    "notable_practitioners": [
+      "Tarik Hopstock",
+      "Garry Tonon"
+    ],
+    "related_techniques": [
+      "Omoplata",
+      "Kimura",
+      "Armbar",
+      "Side control"
+    ],
+    "notes": "Named after Tarik Hopstock who popularized it. Applied from top positions using the leg to create the omoplata-like leverage. Very modern technique with limited defense understanding in the broader community.",
+    "id": 30
+  },
+  {
+    "name": "Bicep slicer",
+    "aka": [
+      "Bicep crusher",
+      "arm crush",
+      "bicep lock"
+    ],
+    "category": "Submission",
+    "subcategory": "Joint lock",
+    "ruleset_legality": "ADCC / Submission only (banned in IBJJF until brown/black belt)",
+    "gi_nogi": "Both",
+    "body_target": "Elbow",
+    "position_entered_from": [
+      "Guard bottom",
+      "Mount",
+      "Side control",
+      "Triangle position"
+    ],
+    "common_setups": [
+      "Triangle \u2192 arm not fully through \u2192 knee jams into bicep as compression",
+      "Armbar setup \u2192 arm trapped at angle \u2192 knee/forearm into bicep",
+      "Side control \u2192 arm isolated \u2192 knee into bicep"
+    ],
+    "primary_counters": [
+      "Tap early \u2014 injury can happen suddenly",
+      "Keep arms fully extended in danger positions",
+      "Pull arm free before compression is applied"
+    ],
+    "risk_level": "High",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Submission only",
+      "ADCC-focused"
+    ],
+    "notable_practitioners": [
+      "Eddie Cummings",
+      "Craig Jones"
+    ],
+    "related_techniques": [
+      "Armbar",
+      "Triangle",
+      "Calf slicer"
+    ],
+    "notes": "Compression lock \u2014 the bone or knee acts as a fulcrum against the soft tissue of the bicep and elbow. Illegal at lower IBJJF belt levels. Injury can occur before significant pain \u2014 tap quickly.",
+    "id": 31
+  },
+  {
+    "name": "Calf slicer",
+    "aka": [
+      "Calf crusher",
+      "bicep slicer for legs",
+      "compression lock"
+    ],
+    "category": "Submission",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only (restricted IBJJF)",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Guard top",
+      "Leg entanglements",
+      "Single leg X"
+    ],
+    "common_setups": [
+      "SLX \u2192 opponent postures \u2192 thread leg through and compress calf",
+      "Turtle attack \u2192 leg thread between legs \u2192 sit back and squeeze",
+      "50/50 \u2192 transition when opponent straightens leg"
+    ],
+    "primary_counters": [
+      "Tap early \u2014 very high injury potential",
+      "Keep legs bent and active",
+      "Prevent leg thread before it is established"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "No-gi submission wrestling",
+      "Leg lock systems"
+    ],
+    "notable_practitioners": [
+      "Eddie Cummings",
+      "Geo Martinez"
+    ],
+    "related_techniques": [
+      "Bicep slicer",
+      "Heel hook",
+      "Kneebar",
+      "Single leg X"
+    ],
+    "notes": "Compression of the calf against the knee joint. Very fast injury potential \u2014 the fibula and tibia can be compressed before significant pain signals. Illegal in IBJJF at most belt levels. Frequently appears in no-gi submission-only events.",
+    "id": 32
+  },
+  {
+    "name": "Heel hook",
+    "aka": [
+      "Inside heel hook (IHH)",
+      "outside heel hook (OHH)",
+      "ashi no hiza hishigi"
+    ],
+    "category": "Submission",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only (outside heel hook banned IBJJF; inside legal brown/black)",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Ashi garami",
+      "Outside ashi",
+      "50/50",
+      "Single leg X",
+      "Honey hole"
+    ],
+    "common_setups": [
+      "Ashi garami \u2192 cup the heel \u2192 rotate toward your hip (inside)",
+      "Outside ashi \u2192 heel hook cup \u2192 rotate away from opponent (outside)",
+      "50/50 \u2192 inside heel hook from equal position",
+      "Saddle / 411 \u2192 inside heel hook from dominant control"
+    ],
+    "primary_counters": [
+      "Never straighten the trapped leg \u2014 keep knee bent",
+      "Heel hook defense: step over and re-shell",
+      "Knee shield to prevent ashi entry",
+      "Never pull the foot \u2014 rotate the entire body instead"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Danaher Death Squad",
+      "Leg lock systems",
+      "ADCC-focused",
+      "No-gi sport BJJ"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Eddie Cummings",
+      "Craig Jones",
+      "Lachlan Giles"
+    ],
+    "related_techniques": [
+      "Ashi garami",
+      "Kneebar",
+      "Toehold",
+      "Saddle position",
+      "50/50"
+    ],
+    "notes": "Rotates the knee joint beyond its natural range of motion. Inside heel hook rotates inward (medial); outside heel hook rotates outward (lateral) and is generally considered more dangerous. Injury to the ACL, MCL, and meniscus can occur very quickly \u2014 tap immediately when feeling pressure. The Danaher Death Squad systematized heel hooks into a complete leg attack game.",
+    "id": 33
+  },
+  {
+    "name": "Kneebar",
+    "aka": [
+      "Hiza hishigi",
+      "knee bar",
+      "straight knee lock"
+    ],
+    "category": "Submission",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only (banned most IBJJF divisions)",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Guard passing",
+      "Leg entanglements",
+      "Open guard",
+      "Turtle attack"
+    ],
+    "common_setups": [
+      "Guard pass attempt \u2192 opponent kicks \u2192 step over leg \u2192 armbar mechanics on the knee",
+      "50/50 \u2192 transition from heel hook \u2192 straighten and kneebar",
+      "Standing \u2192 catch a kick \u2192 kneebar mechanics"
+    ],
+    "primary_counters": [
+      "Keep knee bent \u2014 never straighten the trapped leg",
+      "Heel of the trapped leg points toward opponent",
+      "Tuck chin and roll toward opponent"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "ADCC-focused",
+      "Submission only",
+      "Leg lock systems"
+    ],
+    "notable_practitioners": [
+      "Ryan Hall",
+      "Craig Jones",
+      "Lachlan Giles"
+    ],
+    "related_techniques": [
+      "Heel hook",
+      "Toehold",
+      "Ashi garami",
+      "Calf slicer"
+    ],
+    "notes": "Hyperextends the knee \u2014 same mechanics as an armbar but applied to the leg. The hips drive the knee past its natural extension. Injury to the PCL and ACL can occur. Must straighten the leg to finish \u2014 keeping knee bent is the primary defense.",
+    "id": 34
+  },
+  {
+    "name": "Toehold",
+    "aka": [
+      "Ashi kansetsu",
+      "foot lock (toehold)",
+      "toe hold"
+    ],
+    "category": "Submission",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only (restricted IBJJF)",
+    "gi_nogi": "Both",
+    "body_target": "Ankle",
+    "position_entered_from": [
+      "Leg entanglements",
+      "50/50",
+      "Ashi garami",
+      "Guard passing"
+    ],
+    "common_setups": [
+      "Leg entanglement \u2192 figure-four grip on foot \u2192 rotate the foot away from opponent",
+      "50/50 \u2192 switch from heel hook to toehold when opponent defends",
+      "Outside ashi \u2192 reach for top of foot \u2192 figure-four \u2192 twist"
+    ],
+    "primary_counters": [
+      "Rotate the body in the same direction as the toehold to relieve pressure",
+      "Keep ankle flexed \u2014 never let foot be isolated and extended",
+      "Prevent the figure-four grip"
+    ],
+    "risk_level": "High",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Leg lock systems",
+      "ADCC-focused",
+      "No-gi submission wrestling"
+    ],
+    "notable_practitioners": [
+      "Dean Lister",
+      "Craig Jones",
+      "Garry Tonon"
+    ],
+    "related_techniques": [
+      "Heel hook",
+      "Ankle lock",
+      "Kneebar",
+      "Ashi garami"
+    ],
+    "notes": "Figure-four grip on the foot rotates the ankle and loads the ligaments of the ankle and knee. Different injury pathway from heel hook \u2014 loads the medial structures of the knee from the other direction. Knee injury is the main risk, not ankle injury as name implies.",
+    "id": 35
+  },
+  {
+    "name": "Ankle lock",
+    "aka": [
+      "Straight ankle lock",
+      "Achilles lock",
+      "foot lock"
+    ],
+    "category": "Submission",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "All (with conditions \u2014 IBJJF allows from blue belt no-gi)",
+    "gi_nogi": "Both",
+    "body_target": "Ankle",
+    "position_entered_from": [
+      "Guard passing",
+      "Leg entanglements",
+      "Ashi garami",
+      "Single leg X"
+    ],
+    "common_setups": [
+      "Ashi garami \u2192 blade of forearm under Achilles \u2192 squeeze and hip extension",
+      "Guard passing \u2192 opponent kicks out \u2192 catch ankle and lock",
+      "Single leg X \u2192 opponent defends heel hook \u2192 transition to ankle lock"
+    ],
+    "primary_counters": [
+      "Sit up and engage with the leg",
+      "Turn hips toward opponent",
+      "Knee line defense: protect the knee before ankle"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Leg lock systems",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Dean Lister",
+      "Masakazu Imanari",
+      "Nicky Rodriguez"
+    ],
+    "related_techniques": [
+      "Heel hook",
+      "Toehold",
+      "Kneebar",
+      "Ashi garami"
+    ],
+    "notes": "The most beginner-accessible leg lock. The blade of the forearm sits on the Achilles tendon while hip extension levers the ankle. Often a gateway submission that teaches the mechanics of leg entanglements. Heel hooks are the more dangerous follow-up when ankle lock is defended.",
+    "id": 36
+  },
+  {
+    "name": "Estima lock",
+    "aka": [
+      "Top foot lock",
+      "Estima lock"
+    ],
+    "category": "Submission",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only",
+    "gi_nogi": "Both",
+    "body_target": "Ankle",
+    "position_entered_from": [
+      "Guard passing",
+      "Leg entanglement",
+      "Open guard"
+    ],
+    "common_setups": [
+      "Opponent uses foot to push hip \u2192 reach and grab top of foot \u2192 fold foot toward shin",
+      "Torreando pass attempt \u2192 opponent frames with foot \u2192 grab top \u2192 crank"
+    ],
+    "primary_counters": [
+      "Never use the top of the foot to frame \u2014 use the shin or knee",
+      "Remove the foot before grip is established",
+      "Rotate toward opponent"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Sport BJJ",
+      "No-gi submission only"
+    ],
+    "notable_practitioners": [
+      "Victor Estima",
+      "Braulio Estima"
+    ],
+    "related_techniques": [
+      "Ankle lock",
+      "Toehold",
+      "Torreando pass"
+    ],
+    "notes": "Named after Victor Estima. Applied to the top of the foot when opponent posts with the dorsum of the foot. Folds the foot toward the shin, loading the top of the ankle. Happens very fast \u2014 injury can occur before opponent realizes the position is dangerous.",
+    "id": 37
+  },
+  {
+    "name": "Inside heel hook",
+    "aka": [
+      "IHH",
+      "ashi no hiza hishigi medial"
+    ],
+    "category": "Leg Entanglement",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only (IBJJF brown/black no-gi only)",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Ashi garami",
+      "Single leg X",
+      "Honey hole / saddle"
+    ],
+    "common_setups": [
+      "Ashi garami \u2192 armpit grips heel \u2192 rotate elbow toward ceiling (internal rotation)",
+      "Honey hole \u2192 more powerful inside heel hook due to dominant position",
+      "50/50 \u2192 inside heel hook from equal leg entanglement"
+    ],
+    "primary_counters": [
+      "Heel hook defense: step over the attacking leg with the free leg",
+      "Never rotate away \u2014 rotate your whole body toward opponent instead",
+      "Keep knee bent and engaged"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Danaher Death Squad",
+      "Leg lock systems",
+      "ADCC-focused"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Eddie Cummings",
+      "Nicky Ryan"
+    ],
+    "related_techniques": [
+      "Outside heel hook",
+      "Ashi garami",
+      "Kneebar",
+      "Toehold",
+      "Saddle position"
+    ],
+    "notes": "Medial rotation of the knee. The heel is cupped in the armpit and the elbow rotates toward the ceiling, creating internal rotation at the knee. ACL, MCL, and meniscus are all at risk. The Danaher system emphasizes the importance of understanding knee line \u2014 if the knee can't rotate, the ankle drives pressure into the knee.",
+    "id": 38
+  },
+  {
+    "name": "Outside heel hook",
+    "aka": [
+      "OHH",
+      "ashi no hiza hishigi lateral",
+      "reverse heel hook"
+    ],
+    "category": "Leg Entanglement",
+    "subcategory": "Leg lock",
+    "ruleset_legality": "ADCC / Submission only (banned IBJJF at all levels)",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Outside ashi",
+      "50/50",
+      "Reverse ashi"
+    ],
+    "common_setups": [
+      "Outside ashi \u2192 cup heel \u2192 rotate elbow away from opponent (external rotation)",
+      "50/50 \u2192 opponent turns away \u2192 transition to outside heel hook",
+      "Front headlock \u2192 opponent turtles \u2192 sit to outside ashi \u2192 OHH"
+    ],
+    "primary_counters": [
+      "Straightening is safer than bending for OHH defense",
+      "Keep heel pointing toward opponent",
+      "Prevent outside ashi control from being established"
+    ],
+    "risk_level": "High",
+    "skill_level": "Elite",
+    "style_association": [
+      "Danaher Death Squad",
+      "Leg lock systems",
+      "ADCC elite competition"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Nicky Rod",
+      "Craig Jones"
+    ],
+    "related_techniques": [
+      "Inside heel hook",
+      "Ashi garami",
+      "Kneebar",
+      "50/50"
+    ],
+    "notes": "External rotation of the knee \u2014 generally considered more dangerous than inside heel hook. The LCL, PCL, and posterolateral corner are at risk. Banned in IBJJF at all levels due to injury severity. Gordon Ryan has finished numerous elite-level opponents with this technique.",
+    "id": 39
+  },
+  {
+    "name": "Closed guard",
+    "aka": [
+      "Full guard",
+      "guard",
+      "closed guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any bottom position",
+      "Takedown defense",
+      "Back taken \u2014 legs lock up"
+    ],
+    "common_setups": [
+      "Pull guard from standing",
+      "Opponent passes to half \u2014 re-close legs",
+      "Sprawl defense \u2014 lock legs around waist"
+    ],
+    "primary_counters": [
+      "Stand up to break guard",
+      "Elbow-knee pass",
+      "Stack pass \u2014 posture up and stack"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Traditional BJJ",
+      "Self-defense",
+      "MMA",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Roger Gracie",
+      "Demian Maia"
+    ],
+    "related_techniques": [
+      "Hip bump sweep",
+      "Scissor sweep",
+      "Triangle choke",
+      "Armbar",
+      "Kimura",
+      "Collar choke",
+      "Guillotine"
+    ],
+    "notes": "The foundational BJJ position. Legs locked behind opponent's back, controlling posture and preventing standing. Three primary threats from closed guard: break posture for chokes/sweeps, create distance for triangles/armbars, or use underhook for sweeps. Losing effectiveness as game evolves toward open guards but remains essential at all levels.",
+    "id": 40
+  },
+  {
+    "name": "Half guard",
+    "aka": [
+      "Half guard",
+      "half mount bottom"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Closed guard \u2014 one leg released",
+      "Guard pass defense",
+      "Any bottom position"
+    ],
+    "common_setups": [
+      "Closed guard \u2192 opponent passes one leg \u2192 lock remaining leg",
+      "Side control escape \u2192 knee shield to half guard",
+      "Takedown defense \u2014 catch one leg"
+    ],
+    "primary_counters": [
+      "Knee slice pass",
+      "Smash pass",
+      "Tilt pass to side control"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Tom DeBlass",
+      "Neil Melanson"
+    ],
+    "related_techniques": [
+      "Deep half guard",
+      "Z-guard / knee shield",
+      "Dogfight",
+      "Half guard sweep",
+      "Lockdown",
+      "Waiter sweep"
+    ],
+    "notes": "One leg trapped between opponent's legs. Foundation for a vast number of sub-systems: deep half, Z-guard, lockdown (10th Planet), dogfight/WT half. Underhook battle is the central conflict \u2014 who gets the underhook determines who attacks.",
+    "id": 41
+  },
+  {
+    "name": "Butterfly guard",
+    "aka": [
+      "Ashi garami guard",
+      "hook guard",
+      "butterfly"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Seated open guard",
+      "Half guard transition",
+      "Open guard"
+    ],
+    "common_setups": [
+      "Sit up with hooks under opponent's thighs",
+      "Transition from closed guard when opponent creates distance",
+      "Pull guard to seated butterfly position"
+    ],
+    "primary_counters": [
+      "Smash the hooks to the mat (leg drag)",
+      "Stay low and don't allow hooks to be inserted",
+      "Backstep pass \u2014 step around hooks"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "No-gi BJJ",
+      "Wrestling-base BJJ",
+      "Marcelo Garcia system"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Jeff Glover",
+      "Lucas Lepri"
+    ],
+    "related_techniques": [
+      "Butterfly sweep",
+      "X-guard",
+      "Arm drag to back",
+      "Butterfly guard pass",
+      "Single leg X"
+    ],
+    "notes": "Hooks under opponent's inner thighs from seated position. Primary weapon is the butterfly sweep \u2014 using the hooks to off-balance and roll. Marcelo Garcia's system built around butterfly guard is perhaps the most refined in BJJ. Arm drags to the back are equally important from this position.",
+    "id": 42
+  },
+  {
+    "name": "X-guard",
+    "aka": [
+      "Ashi garami double hook",
+      "X-guard",
+      "cross guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Butterfly guard",
+      "Single leg takedown defense",
+      "Half guard"
+    ],
+    "common_setups": [
+      "Butterfly guard \u2192 hook drops under one thigh \u2192 other leg hooks over top \u2192 X formed",
+      "Single leg taken \u2192 drop to X-guard",
+      "SLX transition \u2192 second hook inserted"
+    ],
+    "primary_counters": [
+      "Jump over the hook",
+      "Knee cut through the hooks",
+      "Backstep to remove hooks"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "Marcelo Garcia system",
+      "Leg lock entries"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Rafael Mendes",
+      "Bernardo Faria"
+    ],
+    "related_techniques": [
+      "Butterfly guard",
+      "Single leg X",
+      "X-guard sweep",
+      "Ashi garami"
+    ],
+    "notes": "Two hooks control one leg from below \u2014 one under the thigh, one over the thigh. Creates a powerful mechanical advantage for sweeping. The X-guard sweep tilts opponent backward while the guard player extends. Natural entry point to single leg X and ashi garami for leg lock systems.",
+    "id": 43
+  },
+  {
+    "name": "Spider guard",
+    "aka": [
+      "Spider guard",
+      "sleeve-foot guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard gi",
+      "Closed guard opening"
+    ],
+    "common_setups": [
+      "Grip both sleeves \u2192 place feet in biceps/elbows \u2192 extend legs to control posture",
+      "Sit up guard \u2192 grab sleeves \u2192 place feet on biceps",
+      "Recover to open guard \u2192 establish sleeve grips first"
+    ],
+    "primary_counters": [
+      "Push knees to mat to kill guard",
+      "Backstep \u2014 free one bicep \u2192 pass",
+      "Torreando: grab pants \u2192 remove feet"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Cobrinha",
+      "Rafael Mendes",
+      "Lucas Lepri"
+    ],
+    "related_techniques": [
+      "Triangle from spider",
+      "Omoplata from spider",
+      "Lasso guard",
+      "Collar-sleeve guard"
+    ],
+    "notes": "Sleeve grips with feet in biceps create extreme control of posture and arm positioning. Feet on biceps extend to off-balance; feet on hips control distance. Highly effective in gi competition but non-transferable to no-gi. Requires strong grip strength and hip flexibility.",
+    "id": 44
+  },
+  {
+    "name": "De La Riva guard",
+    "aka": [
+      "DLR",
+      "de la riva",
+      "outside hook guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "Standing guard recovery"
+    ],
+    "common_setups": [
+      "Opponent stands \u2192 inside hook on lead leg from outside \u2192 collar or ankle grip",
+      "Open guard \u2192 step in \u2192 hook around outside of lead leg",
+      "Guard recovery from half \u2192 insert DLR hook"
+    ],
+    "primary_counters": [
+      "Torreando pass",
+      "Knee cut \u2014 drive through the hook",
+      "Long step pass"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "IBJJF gi competition"
+    ],
+    "notable_practitioners": [
+      "Ricardo De La Riva",
+      "Rafael Mendes",
+      "Leandro Lo"
+    ],
+    "related_techniques": [
+      "Berimbolo",
+      "Reverse DLR",
+      "DLR sweep",
+      "Back take from DLR",
+      "Kiss of the dragon"
+    ],
+    "notes": "Ricardo De La Riva developed this system in the 1980s. The hook wraps the outside of the opponent's lead leg from the inside. Foundation for the modern sport BJJ back-take system \u2014 especially the berimbolo. Reverse DLR mirrors this on the inside leg.",
+    "id": 45
+  },
+  {
+    "name": "Reverse De La Riva guard",
+    "aka": [
+      "RDLR",
+      "reverse DLR",
+      "inside hook guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "DLR \u2014 opponent steps around hook"
+    ],
+    "common_setups": [
+      "DLR hook \u2192 opponent steps around \u2192 hook switches to inside",
+      "Open guard \u2192 inside hook on lead leg",
+      "Standing recovery \u2192 insert RDLR hook"
+    ],
+    "primary_counters": [
+      "Headquarters pass",
+      "Leg drag",
+      "Long step to side control"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "Danaher leg lock entries"
+    ],
+    "notable_practitioners": [
+      "John Danaher",
+      "Gordon Ryan",
+      "Rafael Mendes"
+    ],
+    "related_techniques": [
+      "De La Riva guard",
+      "Single leg X",
+      "Ashi garami",
+      "RDLR sweep",
+      "Leg lock entries from RDLR"
+    ],
+    "notes": "Mirror of DLR \u2014 hook is on the inside of the lead leg rather than outside. Primary entry point for the Danaher leg lock system \u2014 RDLR transitions naturally into single leg X (ashi garami), which opens heel hooks. Also used as a sweep guard.",
+    "id": 46
+  },
+  {
+    "name": "Lasso guard",
+    "aka": [
+      "Lasso",
+      "sleeve wrap guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Spider guard",
+      "Open guard gi"
+    ],
+    "common_setups": [
+      "Spider guard \u2192 thread one leg through sleeve grip \u2192 wrap around arm like a lasso",
+      "Open guard \u2192 grip sleeve \u2192 swing leg over and through",
+      "Collar-sleeve \u2192 convert one grip to lasso"
+    ],
+    "primary_counters": [
+      "Break the sleeve grip before lasso is established",
+      "Step over the lasso leg",
+      "Backstep pass"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Keenan Cornelius",
+      "Caio Terra",
+      "Bruno Malfacine"
+    ],
+    "related_techniques": [
+      "Spider guard",
+      "Worm guard",
+      "Triangle from lasso",
+      "Omoplata from lasso",
+      "Collar-sleeve guard"
+    ],
+    "notes": "The leg wraps around the opponent's arm inside the sleeve grip, creating a powerful hook that is difficult to remove. Provides strong control for triangles and omoplatas. Foundation for Keenan Cornelius's lapel guard systems including worm guard.",
+    "id": 47
+  },
+  {
+    "name": "Worm guard",
+    "aka": [
+      "Worm guard",
+      "lapel guard",
+      "Keenan guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Lasso guard",
+      "De La Riva guard",
+      "Open guard gi"
+    ],
+    "common_setups": [
+      "Lasso guard \u2192 grab opponent's own lapel \u2192 thread under their leg \u2192 back to guard",
+      "DLR \u2192 reach for lapel \u2192 thread through and create lock"
+    ],
+    "primary_counters": [
+      "Break the lapel grip before threading \u2014 extremely difficult to break once established",
+      "Stay tight and not allow lapel access",
+      "Specific worm guard passes (requires training)"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "Keenan Cornelius system",
+      "Modern gi sport BJJ"
+    ],
+    "notable_practitioners": [
+      "Keenan Cornelius"
+    ],
+    "related_techniques": [
+      "Lasso guard",
+      "De La Riva guard",
+      "Squid guard",
+      "Reverse worm guard"
+    ],
+    "notes": "Keenan Cornelius invented and systematized the lapel guard family. The opponent's own lapel is threaded around their leg to create a powerful lock that requires specific knowledge to pass. Controversial in competition \u2014 some argue it slows the game. Keenan has dedicated entire instructionals to this system.",
+    "id": 48
+  },
+  {
+    "name": "Rubber guard",
+    "aka": [
+      "Mission control",
+      "new york",
+      "zombie",
+      "crackhead control"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Closed guard",
+      "High guard"
+    ],
+    "common_setups": [
+      "Closed guard \u2192 break posture \u2192 pull leg to shoulder \u2192 establish mission control",
+      "High guard \u2192 opponent postures slightly \u2192 pull leg high \u2192 lock in"
+    ],
+    "primary_counters": [
+      "Stack and smash",
+      "Posture up before leg reaches shoulder",
+      "Grip strip on the controlling leg"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "10th Planet system",
+      "Eddie Bravo system"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Tony Ferguson",
+      "Nick Diaz"
+    ],
+    "related_techniques": [
+      "Gogoplata",
+      "Triangle from rubber guard",
+      "Omoplata",
+      "Twister entry",
+      "Mission control"
+    ],
+    "notes": "Eddie Bravo's system built around extreme flexibility and high guard control. Requires exceptional hip flexibility. Mission control (leg behind neck) \u2192 New York \u2192 Gogoplata is the primary finish sequence. Used effectively by Tony Ferguson in MMA. Less common in sport BJJ due to stalling concerns.",
+    "id": 49
+  },
+  {
+    "name": "Single leg X guard",
+    "aka": [
+      "SLX",
+      "ashi garami",
+      "single leg X"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "X-guard",
+      "Butterfly guard",
+      "RDLR",
+      "Leg entanglement entries"
+    ],
+    "common_setups": [
+      "X-guard \u2192 remove top hook \u2192 single hook under thigh",
+      "RDLR \u2192 sit up \u2192 leg thread \u2192 SLX",
+      "Butterfly guard \u2192 one hook drops \u2192 insert under thigh"
+    ],
+    "primary_counters": [
+      "Jump over the hook",
+      "Knee cut through",
+      "Backstep"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "Danaher leg lock system",
+      "No-gi competition"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Lachlan Giles",
+      "Eddie Cummings"
+    ],
+    "related_techniques": [
+      "X-guard",
+      "Ashi garami",
+      "Heel hook entries",
+      "SLX sweep",
+      "Ankle lock from SLX"
+    ],
+    "notes": "One hook under the thigh from a seated position. Primary entry point into ashi garami / heel hook system. Also functions as a sweep guard \u2014 lifting and off-balancing opponent. The Danaher system uses SLX as the primary gateway into the leg lock matrix.",
+    "id": 50
+  },
+  {
+    "name": "Deep half guard",
+    "aka": [
+      "Deep half",
+      "deep half guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard",
+      "Guard pass defense"
+    ],
+    "common_setups": [
+      "Half guard \u2192 underhook \u2192 drive under opponent's hips \u2192 wrap far leg",
+      "Side control bottom \u2192 invert under \u2192 wrap far leg",
+      "Guard pass attempt \u2192 dive under as opponent passes"
+    ],
+    "primary_counters": [
+      "Stay upright and never let opponent dive under hips",
+      "Whizzer the underhooking arm",
+      "Step over and sprawl to flatten opponent"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Modern sport BJJ",
+      "Jeff Glover system"
+    ],
+    "notable_practitioners": [
+      "Jeff Glover",
+      "Brandon Mullins",
+      "Jake Mackenzie"
+    ],
+    "related_techniques": [
+      "Half guard",
+      "Electric chair sweep",
+      "Back take from deep half",
+      "Waiter sweep"
+    ],
+    "notes": "Guard player dives under opponent's hips, wrapping both arms around the far leg. Creates extremely powerful sweep leverage. Electric chair is the signature submission from this position. Jake Mackenzie has perhaps the most complete deep half game in competition.",
+    "id": 51
+  },
+  {
+    "name": "Z-guard",
+    "aka": [
+      "Knee shield",
+      "Z-guard",
+      "half guard knee shield"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard",
+      "Side control escape"
+    ],
+    "common_setups": [
+      "Half guard \u2192 insert knee shield across opponent's hip/chest as frame",
+      "Side control \u2192 shrimp and create knee shield",
+      "Elbow-knee escape \u2192 create knee shield before full guard is established"
+    ],
+    "primary_counters": [
+      "Tilt pass \u2014 drive knee shield to mat",
+      "Headquarters pass \u2014 sit inside the knee shield",
+      "Long step pass"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "No-gi BJJ",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Tom DeBlass",
+      "Craig Jones"
+    ],
+    "related_techniques": [
+      "Half guard",
+      "Dogfight",
+      "Situp sweep",
+      "Z-guard sweep",
+      "Homer Simpson sweep"
+    ],
+    "notes": "The knee shield is a powerful frame that prevents opponent from flattening you out or passing. The Z-shape of the body (knee shield + body angle) creates the defensive structure. From here, coming up to the underhook is the primary goal to reach dogfight position.",
+    "id": 52
+  },
+  {
+    "name": "Lockdown",
+    "aka": [
+      "Lockdown half guard",
+      "Eddie Bravo lockdown",
+      "vaporizer"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard"
+    ],
+    "common_setups": [
+      "Half guard \u2192 foot-over-foot lockdown on trapped leg \u2192 extend hips to stretch",
+      "Old school sweep failure \u2192 maintain lockdown"
+    ],
+    "primary_counters": [
+      "Knee slice through lockdown",
+      "Stand up out of lockdown",
+      "Whizzer and flatten opponent"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "10th Planet system",
+      "Eddie Bravo system"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Geo Martinez",
+      "Richie Martinez"
+    ],
+    "related_techniques": [
+      "Old school sweep",
+      "Electric chair",
+      "Whip-up",
+      "Dogfight",
+      "Half guard"
+    ],
+    "notes": "10th Planet signature control. Foot-over-foot lock on the trapped leg hyperextends and controls it, preventing opponent from using the leg to pass. Creates a platform for the full 10th Planet half guard system: old school sweep, electric chair, back take sequences.",
+    "id": 53
+  },
+  {
+    "name": "Collar-sleeve guard",
+    "aka": [
+      "Collar sleeve",
+      "93 guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard gi",
+      "Sit-up guard"
+    ],
+    "common_setups": [
+      "One collar grip \u2192 one sleeve grip \u2192 feet on hip and bicep",
+      "Sit-up guard \u2192 establish collar and sleeve \u2192 insert feet"
+    ],
+    "primary_counters": [
+      "Break collar grip first",
+      "Backstep pass",
+      "Knee cut"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Caio Terra",
+      "Lucas Lepri",
+      "Miyao brothers"
+    ],
+    "related_techniques": [
+      "Spider guard",
+      "Sit-up guard",
+      "Triangle from collar-sleeve",
+      "Berimbolo entry"
+    ],
+    "notes": "One collar and one sleeve grip with feet as secondary controls. Highly versatile \u2014 transitions to spider, sit-up guard, berimbolo sequences. The sit-up and arm drag from this position is one of the most effective back-take entries in the gi.",
+    "id": 54
+  },
+  {
+    "name": "93 guard",
+    "aka": [
+      "Sit-up guard",
+      "underhook guard",
+      "wrestling guard"
+    ],
+    "category": "Guard System",
+    "subcategory": "Guard bottom",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard",
+      "Open guard",
+      "Collar-sleeve guard"
+    ],
+    "common_setups": [
+      "Half guard \u2192 get underhook \u2192 sit up \u2192 active guard game",
+      "Open guard \u2192 sit up with underhook or collar grip",
+      "Z-guard \u2192 come up to underhook \u2192 93 guard"
+    ],
+    "primary_counters": [
+      "Whizzer to counter underhook",
+      "Underhook battle",
+      "Circle behind to take back"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "No-gi BJJ",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Matheus Diniz"
+    ],
+    "related_techniques": [
+      "Dogfight",
+      "Sit-up sweep",
+      "Arm drag to back",
+      "Half guard",
+      "Butterfly guard"
+    ],
+    "notes": "Sitting up with an underhook from the bottom, threatening back takes and takedowns. The underhook is the primary weapon \u2014 it creates the dogfight position when both players are seated. Very active, wrestling-influenced guard game.",
+    "id": 55
+  },
+  {
+    "name": "Mount",
+    "aka": [
+      "Mounted position",
+      "tate shiho gatame (partial)",
+      "mount"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Side control",
+      "Guard pass",
+      "Back mount",
+      "Knee on belly"
+    ],
+    "common_setups": [
+      "Side control \u2192 knee slide to mount",
+      "Guard pass \u2192 drive knee through to mount",
+      "Back mount \u2192 opponent turns \u2192 transition to mount",
+      "Knee on belly \u2192 step over to mount"
+    ],
+    "primary_counters": [
+      "Upa / bridge and roll",
+      "Elbow-knee escape to guard",
+      "Half guard recovery"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Traditional BJJ",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Roger Gracie",
+      "Demian Maia",
+      "Rickson Gracie"
+    ],
+    "related_techniques": [
+      "Rear naked choke",
+      "Armbar",
+      "Collar choke",
+      "Americana",
+      "Ezekiel",
+      "S-mount"
+    ],
+    "notes": "Sitting on opponent's chest or belly, knees on the mat beside their hips. Highest control position in BJJ after back mount. High mount (close to head) is more controlling but harder to hold; low mount is more stable. S-mount is an advanced variation that threatens armbar and triangle simultaneously.",
+    "id": 56
+  },
+  {
+    "name": "Back mount",
+    "aka": [
+      "Rear mount",
+      "back control",
+      "ushiro kesa gatame (partial)"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Back take",
+      "Turtle",
+      "Sweep",
+      "Guard pass to back"
+    ],
+    "common_setups": [
+      "Take back via arm drag",
+      "Back take from dogfight",
+      "Berimbolo back take",
+      "Turtle roll to back"
+    ],
+    "primary_counters": [
+      "Seatbelt strip \u2014 shoulder walk escape",
+      "Hip escape to half guard",
+      "Roll opponent over"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "No-gi BJJ",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Gordon Ryan",
+      "Andre Galvao"
+    ],
+    "related_techniques": [
+      "Rear naked choke",
+      "Bow and arrow choke",
+      "Body triangle",
+      "Seatbelt control"
+    ],
+    "notes": "Chest to back, hooks in or body triangle. Most dominant position in BJJ \u2014 4 points in gi competition, back mount in no-gi. The seatbelt grip (top arm over chest, bottom arm under armpit) is the standard control. Body triangle replaces hooks for more secure control. Point of departure for RNC and bow & arrow.",
+    "id": 57
+  },
+  {
+    "name": "Side control",
+    "aka": [
+      "Kesa gatame (partial)",
+      "cross body",
+      "side mount",
+      "100 kilos"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Guard pass",
+      "Takedown",
+      "Sweep",
+      "Knee on belly"
+    ],
+    "common_setups": [
+      "Any guard pass finish",
+      "Double leg takedown \u2192 sprawl to side control",
+      "Sweep opponent to side control"
+    ],
+    "primary_counters": [
+      "Frame and shrimp to guard",
+      "Granby roll",
+      "Come to knees (turtle)"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Xande Ribeiro",
+      "Bernardo Faria",
+      "Robert Drysdale"
+    ],
+    "related_techniques": [
+      "Kimura",
+      "Americana",
+      "D'Arce choke",
+      "Arm triangle",
+      "Knee on belly",
+      "North-south"
+    ],
+    "notes": "Hip to hip with opponent, perpendicular to their body. Near side arm traps opponent's far arm or neck. Multiple grips possible: crossface + underhook, crossface + hip, kesa gatame. Standard starting point for submission attacks and mount transitions.",
+    "id": 58
+  },
+  {
+    "name": "North-south position",
+    "aka": [
+      "North-south",
+      "kami shiho gatame",
+      "head-to-toes control"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Side control",
+      "Kimura attempt"
+    ],
+    "common_setups": [
+      "Side control \u2192 walk to head \u2192 north-south",
+      "Kimura from guard \u2014 roll to north-south",
+      "Turtle top \u2014 circle to north-south"
+    ],
+    "primary_counters": [
+      "Bridge and roll",
+      "Granby roll",
+      "Frame and shrimp to half guard"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Robert Drysdale"
+    ],
+    "related_techniques": [
+      "North-south choke",
+      "Kimura from NS",
+      "D'Arce from NS",
+      "Side control"
+    ],
+    "notes": "Head above opponent's head, hips above opponent's chin. Primary attack from here is the north-south choke and kimura. Less stable than side control for beginners \u2014 hips must be heavy and chest pressure maintained. Difficult for opponent to escape due to lack of frames.",
+    "id": 59
+  },
+  {
+    "name": "Knee on belly",
+    "aka": [
+      "Knee on stomach",
+      "knee ride",
+      "tate shiho partial"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Side control",
+      "Guard pass"
+    ],
+    "common_setups": [
+      "Side control \u2192 post foot on mat \u2192 slide knee to belly",
+      "Guard pass \u2014 land in knee on belly",
+      "Transition from mount to KOB"
+    ],
+    "primary_counters": [
+      "Push knee away and recover guard",
+      "Bridge into the knee",
+      "Roll away"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Sport BJJ",
+      "MMA",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Leandro Lo",
+      "Romulo Barral",
+      "Bernardo Faria"
+    ],
+    "related_techniques": [
+      "Side control",
+      "Armbar from KOB",
+      "Baseball bat choke",
+      "Mount"
+    ],
+    "notes": "One knee drives into the opponent's midsection while the other foot posts on the mat. 2 points in IBJJF competition. Creates tremendous discomfort and forces opponent to react \u2014 creating openings for armbars and chokes. A mobile position \u2014 used to transition between side control and mount.",
+    "id": 60
+  },
+  {
+    "name": "Crucifix",
+    "aka": [
+      "Crucifix position",
+      "reverse crucifix"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Turtle top",
+      "Back mount"
+    ],
+    "common_setups": [
+      "Turtle top \u2192 near arm trapped with legs \u2192 far arm controlled \u2192 crucifix",
+      "Back mount \u2192 step arm over and lock with leg \u2192 crucifix"
+    ],
+    "primary_counters": [
+      "Fight the arm trap before both are controlled",
+      "Roll into opponent",
+      "Come to knees before second arm is trapped"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "No-gi submission wrestling"
+    ],
+    "notable_practitioners": [
+      "Neil Melanson",
+      "Garry Tonon"
+    ],
+    "related_techniques": [
+      "Turtle position",
+      "Arm triangle from crucifix",
+      "Neck crank from crucifix",
+      "Back mount"
+    ],
+    "notes": "Both opponent's arms are controlled \u2014 one trapped by legs, one controlled by hands. Creates a highly vulnerable position for submissions including neck cranks, arm triangles, and chokes. Relatively rare in competition but devastating when achieved.",
+    "id": 61
+  },
+  {
+    "name": "Body triangle",
+    "aka": [
+      "Body triangle",
+      "leg triangle on body"
+    ],
+    "category": "Position",
+    "subcategory": "Top control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Back mount"
+    ],
+    "common_setups": [
+      "Back mount hooks \u2192 remove one hook \u2192 figure-four legs around midsection",
+      "Transition from double hooks when opponent defends one hook"
+    ],
+    "primary_counters": [
+      "Create space with elbow into the knee",
+      "Hip escape before triangle is locked",
+      "Roll opponent to relieve pressure"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Back mount specialists",
+      "No-gi BJJ",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Roger Gracie"
+    ],
+    "related_techniques": [
+      "Back mount",
+      "Rear naked choke",
+      "Bow and arrow choke"
+    ],
+    "notes": "Replaces back mount hooks with a triangle figure-four around the opponent's midsection. More secure than hooks \u2014 cannot be simply removed. The squeezing pressure is a submission threat itself (rib/organ pressure). Combined with RNC is extremely difficult to escape.",
+    "id": 62
+  },
+  {
+    "name": "Turtle position (defensive)",
+    "aka": [
+      "Turtle",
+      "all-fours",
+      "combat turtle"
+    ],
+    "category": "Position",
+    "subcategory": "Defensive",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Guard pass defense",
+      "Takedown defense",
+      "Side control escape"
+    ],
+    "common_setups": [
+      "Guard passed \u2192 roll to knees",
+      "Takedown attempted \u2192 drop to turtle",
+      "Side control \u2192 come to knees to prevent mount"
+    ],
+    "primary_counters": [
+      "Opponent attacks back directly",
+      "Clock choke / bow and arrow",
+      "Anaconda / D'Arce choke"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Keenan Cornelius",
+      "Jake Shields"
+    ],
+    "related_techniques": [
+      "Sit-out escape",
+      "Granby roll",
+      "Back take from turtle",
+      "Anaconda choke",
+      "Clock choke"
+    ],
+    "notes": "Defensive position on all fours. Protects against most submissions but is vulnerable to back takes and front headlock attacks. The goal from turtle is to either sit out/switch (wrestling escape) or granby roll to create space. Staying in turtle too long invites back control.",
+    "id": 63
+  },
+  {
+    "name": "50/50 position",
+    "aka": [
+      "50/50",
+      "fifty-fifty",
+      "leg entanglement equal"
+    ],
+    "category": "Leg Entanglement",
+    "subcategory": "Leg control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Leg entanglement exchanges",
+      "DLR",
+      "Heel hook defense"
+    ],
+    "common_setups": [
+      "Heel hook attempt \u2192 opponent defends \u2192 mutual leg entanglement",
+      "DLR \u2192 leg cross \u2192 50/50",
+      "SLX \u2192 opponent counters \u2192 mutual position"
+    ],
+    "primary_counters": [
+      "Escape before 50/50 is locked \u2014 it is very difficult to improve position once equal",
+      "Inside heel hook is the primary attack",
+      "Toehold as secondary"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Leg lock systems",
+      "Modern no-gi BJJ",
+      "ADCC competition"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Eddie Cummings",
+      "Garry Tonon"
+    ],
+    "related_techniques": [
+      "Inside heel hook",
+      "Outside heel hook",
+      "Ashi garami",
+      "Saddle position"
+    ],
+    "notes": "Symmetrical leg entanglement \u2014 both players have equal leg control. Often leads to heel hook exchanges. Points-based scoring often disadvantages 50/50 play as neither player scores. The dominant player is whoever better understands the heel hook mechanics from equal positions.",
+    "id": 64
+  },
+  {
+    "name": "Saddle position",
+    "aka": [
+      "411",
+      "honey hole",
+      "inside sankaku"
+    ],
+    "category": "Leg Entanglement",
+    "subcategory": "Leg control",
+    "ruleset_legality": "ADCC / Submission only",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Leg entanglement",
+      "RDLR",
+      "Single leg X"
+    ],
+    "common_setups": [
+      "SLX \u2192 step over for inside heel \u2192 complete saddle",
+      "Heel hook attempt \u2192 step over top leg \u2192 411 lock",
+      "RDLR transition \u2192 insert both legs"
+    ],
+    "primary_counters": [
+      "Outside heel hook counter attack before locked",
+      "Prevent second leg from crossing over",
+      "Hand fight to prevent heel cup"
+    ],
+    "risk_level": "High",
+    "skill_level": "Elite",
+    "style_association": [
+      "Danaher Death Squad",
+      "Leg lock specialists",
+      "ADCC elite"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Eddie Cummings",
+      "John Danaher"
+    ],
+    "related_techniques": [
+      "Inside heel hook",
+      "Kneebar",
+      "Toehold",
+      "50/50",
+      "Ashi garami"
+    ],
+    "notes": "The 411 (four-one-one) / honey hole is the dominant leg entanglement position. Both legs are inside the opponent's \u2014 the outside leg hooks over, the inside leg hooks under. Creates the highest-percentage inside heel hook and is asymmetric, giving attacker advantage. Gordon Ryan has made this the centerpiece of his leg lock system.",
+    "id": 65
+  },
+  {
+    "name": "Ashi garami",
+    "aka": [
+      "Single leg X",
+      "leg knot",
+      "ashi garami"
+    ],
+    "category": "Leg Entanglement",
+    "subcategory": "Leg control",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "RDLR",
+      "SLX guard",
+      "Guard passing"
+    ],
+    "common_setups": [
+      "RDLR \u2192 sit up \u2192 thread second leg \u2192 ashi garami",
+      "SLX \u2192 more upright position with full leg lock entry",
+      "Guard pass attempt caught \u2192 sit back to ashi"
+    ],
+    "primary_counters": [
+      "Step over the hook",
+      "Knee shield to prevent entry",
+      "Jump over"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Danaher leg lock system",
+      "No-gi BJJ",
+      "Judo origin"
+    ],
+    "notable_practitioners": [
+      "Masakazu Imanari",
+      "Gordon Ryan",
+      "John Danaher"
+    ],
+    "related_techniques": [
+      "Heel hook",
+      "Ankle lock",
+      "Single leg X",
+      "Outside ashi",
+      "Saddle"
+    ],
+    "notes": "The fundamental leg entanglement \u2014 one hook under the thigh from the outside. Primary attacking position for ankle locks. The entry point for the entire Danaher leg lock system. Imanari roll is a spinning entry to ashi garami from standing.",
+    "id": 66
+  },
+  {
+    "name": "Hip bump sweep",
+    "aka": [
+      "Sit-up sweep",
+      "hip bump",
+      "kimura sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Closed guard"
+    ],
+    "common_setups": [
+      "Closed guard \u2192 opponent postures up \u2192 sit up explosively \u2192 post hand \u2192 rotate hips through",
+      "Set up with kimura attempt \u2014 opponent posts hand to defend \u2192 hip bump that hand",
+      "Collar grip \u2192 pull \u2192 opponent resists \u2192 sit up into hip bump"
+    ],
+    "primary_counters": [
+      "Post the arm to the mat",
+      "Base wide with knees",
+      "Post the head to the mat"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Traditional BJJ"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Demian Maia"
+    ],
+    "related_techniques": [
+      "Scissor sweep",
+      "Kimura from guard",
+      "Triangle from failed sweep",
+      "Closed guard"
+    ],
+    "notes": "The sit-up sweep. Drive hips through explosively \u2014 the power comes from sitting to your hip and driving through, not from pulling with your arms. Works best when opponent is posturing up. Naturally chains with the kimura \u2014 if they post to stop the sweep, attack the posted arm.",
+    "id": 67
+  },
+  {
+    "name": "Scissor sweep",
+    "aka": [
+      "Kani basami (variation)",
+      "scissor sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Closed guard"
+    ],
+    "common_setups": [
+      "Open guard \u2192 one foot on hip \u2192 other foot on thigh \u2192 scissor legs",
+      "Closed guard \u2192 open \u2192 establish scissor position \u2192 chop",
+      "Collar-sleeve \u2192 pull sleeve down \u2192 scissor legs"
+    ],
+    "primary_counters": [
+      "Base wide",
+      "Post the free leg",
+      "Backstep away from sweep"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Traditional BJJ",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Royce Gracie",
+      "Jean Jacques Machado"
+    ],
+    "related_techniques": [
+      "Hip bump sweep",
+      "Flower sweep",
+      "Collar-sleeve guard",
+      "Closed guard"
+    ],
+    "notes": "One leg pushes at the hip, other leg chops behind the knee, creating a scissoring action that destroys balance. The collar-sleeve version is more common in modern gi \u2014 sleeve controls the arm while the scissor action is applied. Must control the sleeve to prevent the post.",
+    "id": 68
+  },
+  {
+    "name": "Flower sweep",
+    "aka": [
+      "Pendulum sweep",
+      "flower sweep",
+      "hook kick sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Closed guard"
+    ],
+    "common_setups": [
+      "Closed guard \u2192 opponent leans forward \u2192 hook leg behind knee \u2192 pendulum swing \u2192 reverse",
+      "Failed hip bump sweep \u2192 arm isolated \u2192 grab arm \u2192 pendulum opposite leg"
+    ],
+    "primary_counters": [
+      "Base with both knees \u2014 don't lean forward",
+      "Remove arm from isolation",
+      "Post the free leg"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Traditional BJJ",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Royce Gracie",
+      "Renzo Gracie"
+    ],
+    "related_techniques": [
+      "Hip bump sweep",
+      "Scissor sweep",
+      "Closed guard",
+      "Omoplata"
+    ],
+    "notes": "Uses a pendulum kicking motion of one leg to create rotational momentum while gripping the arm. The leg swings from behind the knee in an arc \u2014 the power comes from the pendulum motion, not from leg strength. Transitions naturally to omoplata if opponent rolls forward.",
+    "id": 69
+  },
+  {
+    "name": "Butterfly sweep",
+    "aka": [
+      "Hook sweep",
+      "butterfly sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Butterfly guard"
+    ],
+    "common_setups": [
+      "Butterfly guard \u2192 establish underhook \u2192 lift hook while controlling far side \u2192 roll over hook",
+      "Butterfly guard \u2192 arm drag \u2192 sweep over dragged arm side",
+      "Sit-up guard \u2192 establish underhook \u2192 butterfly hook elevates"
+    ],
+    "primary_counters": [
+      "Post the hand",
+      "Crossface to flatten",
+      "Go to the side being swept"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "No-gi BJJ",
+      "Marcelo Garcia system"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Lucas Lepri"
+    ],
+    "related_techniques": [
+      "Butterfly guard",
+      "Arm drag",
+      "X-guard",
+      "Elevator sweep"
+    ],
+    "notes": "The primary butterfly guard sweep. Underhook controls the far side, hook lifts the near side. The key mechanic is connecting the underhook to the hook lift \u2014 when the underhook rises, the hook follows. Marcelo Garcia's butterfly sweep is the definitive version.",
+    "id": 70
+  },
+  {
+    "name": "Berimbolo",
+    "aka": [
+      "Inversion sweep",
+      "berimbolo back take"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep / back take",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "De La Riva guard",
+      "Collar-sleeve guard"
+    ],
+    "common_setups": [
+      "DLR \u2192 grip sleeve and ankle \u2192 invert under hips \u2192 hook over near hip \u2192 back take",
+      "Collar-sleeve \u2192 pull to off-balance \u2192 invert \u2192 berimbolo rotation"
+    ],
+    "primary_counters": [
+      "Step over before the rotation completes",
+      "Sit to the floor and flatten",
+      "Specific anti-berimbolo pressure from passing"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "Modern sport BJJ",
+      "Mendes Brothers system",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Rafael Mendes",
+      "Guilherme Mendes",
+      "Paulo Miyao"
+    ],
+    "related_techniques": [
+      "De La Riva guard",
+      "Kiss of the dragon",
+      "Back take",
+      "Collar-sleeve guard"
+    ],
+    "notes": "The Mendes Brothers systematized the berimbolo in the early 2010s, transforming modern gi competition. An inversion from DLR that threads under the opponent to emerge behind them. Requires significant inversion ability and timing. Kiss of the dragon is the counter-berimbolo.",
+    "id": 71
+  },
+  {
+    "name": "X-guard sweep",
+    "aka": [
+      "X-sweep",
+      "X-guard tilt"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "X-guard",
+      "Single leg X"
+    ],
+    "common_setups": [
+      "X-guard \u2192 angle foot on hip outward \u2192 other foot pushes \u2192 tilt opponent back",
+      "SLX \u2192 extend both hooks \u2192 opponent falls back \u2192 come up"
+    ],
+    "primary_counters": [
+      "Jump over the hook",
+      "Knee cut",
+      "Hop to the extended side"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Sport BJJ",
+      "Marcelo Garcia system"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Bernardo Faria"
+    ],
+    "related_techniques": [
+      "X-guard",
+      "Single leg X",
+      "Butterfly sweep",
+      "Ashi garami entries"
+    ],
+    "notes": "The extension of both X-guard hooks simultaneously creates a powerful mechanical tilt. The outer foot pushes the hip, the inner foot lifts the thigh \u2014 coordinated extension tilts opponent backward.",
+    "id": 72
+  },
+  {
+    "name": "De La Riva sweep",
+    "aka": [
+      "DLR sweep",
+      "tripod sweep variation"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "De La Riva guard"
+    ],
+    "common_setups": [
+      "DLR \u2192 grip ankle and collar \u2192 push hip foot \u2192 tilt forward",
+      "DLR \u2192 sickle sweep variation: ankle grip \u2192 push knee back while pulling ankle"
+    ],
+    "primary_counters": [
+      "Post the free hand",
+      "Backstep to remove hook",
+      "Drive knee through"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ gi"
+    ],
+    "notable_practitioners": [
+      "Ricardo De La Riva",
+      "Cobrinha"
+    ],
+    "related_techniques": [
+      "De La Riva guard",
+      "Berimbolo",
+      "Back take from DLR",
+      "Tripod sweep"
+    ],
+    "notes": "Multiple sweep options from DLR \u2014 push ankle away while pulling collar, or sickle the ankle. The DLR hook provides the mechanical advantage for tilting the opponent.",
+    "id": 73
+  },
+  {
+    "name": "Electric chair sweep",
+    "aka": [
+      "Electric chair",
+      "calf slicer sweep",
+      "deep half sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep / submission threat",
+    "ruleset_legality": "ADCC / Submission only (compression lock aspect)",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Deep half guard",
+      "Lockdown (10th Planet)"
+    ],
+    "common_setups": [
+      "Deep half \u2192 reach through legs \u2192 far leg ankle grip \u2192 extend hips for compression + sweep",
+      "Lockdown \u2192 vaporizer position \u2192 electric chair extension"
+    ],
+    "primary_counters": [
+      "Never let both arms come through the far leg",
+      "Crossface pressure to prevent electric chair entry",
+      "Whizzer to prevent deep half entry"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "10th Planet system",
+      "Deep half guard specialists"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Jeff Glover",
+      "Jake Mackenzie"
+    ],
+    "related_techniques": [
+      "Deep half guard",
+      "Lockdown",
+      "Calf slicer",
+      "Waiter sweep"
+    ],
+    "notes": "The electric chair is both a sweep and a leg lock threat \u2014 the spine extends against the knee while creating the sweep. The leg compression component makes it illegal under IBJJF rules as a calf slicer. Highly effective in submission-only formats.",
+    "id": 74
+  },
+  {
+    "name": "Waiter sweep",
+    "aka": [
+      "Waiter sweep",
+      "leg underhook sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard",
+      "Deep half guard"
+    ],
+    "common_setups": [
+      "Half guard \u2192 underhook far leg \u2192 extend leg up like a waiter's tray \u2192 opponent falls forward",
+      "Deep half \u2192 reach for far ankle \u2192 lift and sweep"
+    ],
+    "primary_counters": [
+      "Sprawl to prevent underhook",
+      "Post free hand",
+      "Step over the lifting leg"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Half guard specialists",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Jeff Glover",
+      "Jake Mackenzie"
+    ],
+    "related_techniques": [
+      "Deep half guard",
+      "Electric chair",
+      "Half guard sweeps"
+    ],
+    "notes": "The far leg is controlled and lifted like a waiter carrying a tray \u2014 hence the name. This off-balances the opponent forward over the guard player. Common finish is to come up behind for back control.",
+    "id": 75
+  },
+  {
+    "name": "Homer Simpson sweep",
+    "aka": [
+      "Old school sweep",
+      "knee shield sweep",
+      "Homer"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Z-guard / knee shield half guard"
+    ],
+    "common_setups": [
+      "Z-guard \u2192 underhook on near arm \u2192 knee shield push \u2192 roll over knee shield side",
+      "Knee shield \u2192 drive opponent back \u2192 switch base and come on top"
+    ],
+    "primary_counters": [
+      "Tilt the knee shield down before opponent can push",
+      "Underhook battle \u2014 don't let them control the arm",
+      "Post far arm"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Half guard systems",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Tom DeBlass",
+      "Craig Jones"
+    ],
+    "related_techniques": [
+      "Z-guard",
+      "Half guard",
+      "Dogfight",
+      "Knee shield"
+    ],
+    "notes": "Named because of the tumbling motion that resembles Homer Simpson falling. The knee shield creates a frame that when opponent pushes into, allows the guard player to roll through to top position.",
+    "id": 76
+  },
+  {
+    "name": "Sit-up sweep",
+    "aka": [
+      "Technical stand-up sweep",
+      "sit-up guard sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Butterfly guard",
+      "Half guard",
+      "Sit-up guard"
+    ],
+    "common_setups": [
+      "Butterfly guard \u2192 underhook \u2192 single leg \u2192 shoot \u2192 complete takedown",
+      "Sit-up guard \u2192 underhook battle won \u2192 technical stand-up and shoot"
+    ],
+    "primary_counters": [
+      "Whizzer to counter the underhook",
+      "Sprawl on the shot",
+      "Underhook battle \u2014 stay on top of the underhook"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Jake Shields"
+    ],
+    "related_techniques": [
+      "Butterfly guard",
+      "93 guard",
+      "Arm drag",
+      "Dogfight"
+    ],
+    "notes": "Come to sitting position with underhook, then shoot to single or double leg. Bridges guard game and takedown game \u2014 the sit-up creates enough distance and angle to execute a takedown from the bottom.",
+    "id": 77
+  },
+  {
+    "name": "Torreando sweep / reversal",
+    "aka": [
+      "Bullfighter guard pass reversal"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard recovery / reversal",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard \u2014 opponent performing torreando pass"
+    ],
+    "common_setups": [
+      "Opponent grabs legs for torreando \u2192 grab their wrists \u2192 pull and come to knees",
+      "Pants grips applied \u2192 shrimp hard away \u2192 grab wrists \u2192 reverse"
+    ],
+    "primary_counters": [
+      "Maintain momentum \u2014 don't pause during the torreando",
+      "Release leg grip quickly"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Sport BJJ",
+      "Guard recovery systems"
+    ],
+    "notable_practitioners": [
+      "Caio Terra",
+      "Lucas Lepri"
+    ],
+    "related_techniques": [
+      "Torreando pass",
+      "Guard recovery",
+      "Open guard"
+    ],
+    "notes": "Counter to the torreando pass \u2014 when opponent has leg grips, pulling their wrists and coming to knees reverses position. Timing is key \u2014 must move before they circle to the side.",
+    "id": 78
+  },
+  {
+    "name": "Tripod sweep",
+    "aka": [
+      "Tripod",
+      "tripod sweep"
+    ],
+    "category": "Sweep",
+    "subcategory": "Guard sweep",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "De La Riva guard"
+    ],
+    "common_setups": [
+      "One foot on hip \u2192 other foot on knee \u2192 grip ankle \u2192 push hip foot while pulling ankle"
+    ],
+    "primary_counters": [
+      "Pull the ankle grip free",
+      "Hop over the leg",
+      "Step backward"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Modern sport BJJ",
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Cobrinha",
+      "Rafael Mendes"
+    ],
+    "related_techniques": [
+      "De La Riva guard",
+      "Sickle sweep",
+      "Hook sweep",
+      "Open guard"
+    ],
+    "notes": "Classic open guard sweep. One foot on hip controls distance, other foot on knee assists with the sweep, ankle grip completes the triangle of control. Very effective against standing opponents.",
+    "id": 79
+  },
+  {
+    "name": "Torreando pass",
+    "aka": [
+      "Bullfighter pass",
+      "torreando",
+      "leg push pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing vs open guard",
+      "Kneeling vs open guard"
+    ],
+    "common_setups": [
+      "Grab both ankles/pants \u2192 push legs to one side \u2192 step around to side control",
+      "Grip both knees \u2192 pivot legs away \u2192 walk to side control",
+      "Grip one pant leg \u2192 push knee across \u2192 circle to pass"
+    ],
+    "primary_counters": [
+      "Hip escape away from pass direction",
+      "Grab the passer's wrists and reverse",
+      "Re-guard with hook"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Sport BJJ",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Leandro Lo",
+      "Bernardo Faria",
+      "Rubens Charles"
+    ],
+    "related_techniques": [
+      "Knee slice pass",
+      "Open guard",
+      "Leg drag",
+      "Side control"
+    ],
+    "notes": "Named after the bullfighter (toreador). Push legs to one side and circle the opposite direction. The key is keeping the opponent's legs away from you as you circle. One of the most fundamental passing techniques \u2014 high percentage and relatively low risk.",
+    "id": 80
+  },
+  {
+    "name": "Knee slice pass",
+    "aka": [
+      "Knee cut pass",
+      "knee slice",
+      "knee through pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard top",
+      "Open guard",
+      "Headquarters position"
+    ],
+    "common_setups": [
+      "Underhook near side \u2192 knee slices through guard from hip to hip \u2192 finish to side control",
+      "Crossface \u2192 knee slides through the gap between opponent's legs",
+      "From headquarters: knee slices through while maintaining crossface"
+    ],
+    "primary_counters": [
+      "Knee shield to block the slice",
+      "Re-guard by pulling knee in",
+      "Underhook to sit-up guard"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Pressure passing"
+    ],
+    "notable_practitioners": [
+      "Bernardo Faria",
+      "Xande Ribeiro",
+      "Tom DeBlass"
+    ],
+    "related_techniques": [
+      "Torreando pass",
+      "Half guard top",
+      "Side control",
+      "Over-under pass"
+    ],
+    "notes": "The knee drives from the hip across the thigh to the mat. Crossface and underhook control the upper body while the knee works. One of the most universal passes \u2014 works from standing, kneeling, and in half guard. The knee must stay in contact and pressure throughout.",
+    "id": 81
+  },
+  {
+    "name": "Over-under pass",
+    "aka": [
+      "Over-under",
+      "OU pass",
+      "headquarters pass variant"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Seated guard",
+      "Open guard",
+      "Half guard top"
+    ],
+    "common_setups": [
+      "One arm over one thigh \u2192 other arm under the other thigh \u2192 drive hips through \u2192 circle to side control",
+      "Headquarters position \u2192 establish over-under grips \u2192 pressure forward"
+    ],
+    "primary_counters": [
+      "Hip escape to create distance",
+      "Triangle as opponent pressures",
+      "Go to back when OU is established"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Pressure passing",
+      "Bernardo Faria system"
+    ],
+    "notable_practitioners": [
+      "Bernardo Faria",
+      "Rodolfo Vieira",
+      "Erberth Santos"
+    ],
+    "related_techniques": [
+      "Knee slice pass",
+      "Double under pass",
+      "Side control",
+      "Headquarters position"
+    ],
+    "notes": "One arm goes over the near thigh, one arm threads under the far thigh. Creates a powerful pinching action that controls both legs simultaneously. The over-under grip allows driving through the guard with body weight. Bernardo Faria built his entire game around this pass.",
+    "id": 82
+  },
+  {
+    "name": "Double under pass",
+    "aka": [
+      "Stack pass",
+      "double under",
+      "folding pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "Guard pass attempt"
+    ],
+    "common_setups": [
+      "Both arms thread under both thighs \u2192 stack opponent on shoulders \u2192 walk hips around \u2192 side control",
+      "Triangle defense: stack the triangle and walk around"
+    ],
+    "primary_counters": [
+      "Hip escape before being stacked",
+      "Granby roll while stacked",
+      "Grab the neck to prevent stacking"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Sport BJJ",
+      "Pressure passing"
+    ],
+    "notable_practitioners": [
+      "Rodolfo Vieira",
+      "Bernardo Faria",
+      "Xande Ribeiro"
+    ],
+    "related_techniques": [
+      "Over-under pass",
+      "Triangle choke defense",
+      "Stack pass",
+      "Side control"
+    ],
+    "notes": "Both arms scoop under both thighs and stack opponent's hips above their shoulders. Very effective against triangle attacks. The stacking removes opponent's ability to hip escape. Finish by walking around the head to side control.",
+    "id": 83
+  },
+  {
+    "name": "Leg drag pass",
+    "aka": [
+      "Leg drag",
+      "leg pull pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "De La Riva guard",
+      "Spider guard"
+    ],
+    "common_setups": [
+      "Grab near leg \u2192 drag across to mat on opposite side \u2192 chest down to pin \u2192 walk to side control",
+      "DLR \u2192 remove hook \u2192 drag leg across \u2192 pin \u2192 pass"
+    ],
+    "primary_counters": [
+      "Hip escape away before leg is dragged",
+      "Frame and create space",
+      "Pull guard back"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Leandro Lo",
+      "Rafael Mendes",
+      "Lucas Lepri"
+    ],
+    "related_techniques": [
+      "Torreando pass",
+      "DLR guard",
+      "Side control",
+      "Back take from leg drag"
+    ],
+    "notes": "Drag one of opponent's legs to the mat across the body's centerline, then establish a chest-to-thigh connection. This pins the leg and collapses the guard structure. Very effective in no-gi because there are no pants grips for the guard player to recover with.",
+    "id": 84
+  },
+  {
+    "name": "Smash pass",
+    "aka": [
+      "Body weight pass",
+      "pressure pass",
+      "smash"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard top",
+      "Open guard",
+      "Turtle top"
+    ],
+    "common_setups": [
+      "Half guard top \u2192 flatten opponent \u2192 crossface \u2192 smash knee shield down \u2192 tilt pass",
+      "General: drive weight into opponent and flatten \u2192 lateral pass",
+      "Underhook battle won \u2192 chest pressure \u2192 walk around"
+    ],
+    "primary_counters": [
+      "Never allow flattening \u2014 stay on side and maintain frames",
+      "Hip escape when pressure is applied",
+      "Come to knees"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Pressure passing system",
+      "Wrestling-base BJJ"
+    ],
+    "notable_practitioners": [
+      "Xande Ribeiro",
+      "Tom DeBlass",
+      "Bernardo Faria"
+    ],
+    "related_techniques": [
+      "Half guard top",
+      "Tilt pass",
+      "Over-under pass",
+      "Side control"
+    ],
+    "notes": "The general category of passing that uses body weight and pressure rather than speed. The philosophy is to first flatten the opponent, then pass. Crossface drives the head away, underhook prevents hip escape, weight kills frames. Less athletic than speed-based passing but very reliable.",
+    "id": 85
+  },
+  {
+    "name": "Tilt pass",
+    "aka": [
+      "Half guard tilt",
+      "tilt",
+      "hip tilt pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Half guard top"
+    ],
+    "common_setups": [
+      "Half guard top \u2192 underhook near side \u2192 step foot over hip \u2192 tilt opponent to back \u2192 slide knee free"
+    ],
+    "primary_counters": [
+      "Don't allow underhook to be established",
+      "Frame on hip to prevent tilt",
+      "Bridge into the tilt direction"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Half guard top systems",
+      "Pressure passing"
+    ],
+    "notable_practitioners": [
+      "Tom DeBlass",
+      "Neil Melanson"
+    ],
+    "related_techniques": [
+      "Half guard top",
+      "Knee slice pass",
+      "Smash pass",
+      "Side control"
+    ],
+    "notes": "From half guard top with underhook \u2014 step far foot over opponent's hip and tilt them to their back. Slides the trapped leg out as they fall back. Clean finish when executed properly.",
+    "id": 86
+  },
+  {
+    "name": "Cartwheel pass",
+    "aka": [
+      "Rolling pass",
+      "cartwheel",
+      "inversion pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "DLR guard"
+    ],
+    "common_setups": [
+      "DLR hook \u2192 opponent's hook on hip \u2192 cartwheel over the hook \u2192 land on other side"
+    ],
+    "primary_counters": [
+      "Maintain the hook through the cartwheel attempt",
+      "Re-guard during cartwheel",
+      "Pull guard"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "Modern sport BJJ",
+      "Acrobatic game"
+    ],
+    "notable_practitioners": [
+      "Rafael Mendes",
+      "Paulo Miyao"
+    ],
+    "related_techniques": [
+      "DLR guard",
+      "Open guard passing",
+      "Torreando pass"
+    ],
+    "notes": "An acrobatic pass that cartwheels over the guard player's legs. High risk/reward \u2014 if executed perfectly, bypasses all guards; if failed, gives up position. Predominantly a sport BJJ technique due to the athletic demands.",
+    "id": 87
+  },
+  {
+    "name": "Headquarters pass",
+    "aka": [
+      "HQ position",
+      "headquarters",
+      "seated half guard management"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "Half guard approach"
+    ],
+    "common_setups": [
+      "Sit inside opponent's guard \u2014 one knee up, one knee down \u2192 inside position \u2192 pass options",
+      "Guard approach \u2192 sit to HQ \u2192 knee slice or over-under from HQ"
+    ],
+    "primary_counters": [
+      "Sit up and attack the near leg",
+      "Take the back from inside HQ",
+      "Establish underhook from guard bottom"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "Danaher passing system"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "John Danaher",
+      "Nicky Rodriguez"
+    ],
+    "related_techniques": [
+      "Knee slice pass",
+      "Over-under pass",
+      "Half guard top",
+      "Leg drag"
+    ],
+    "notes": "A systematic management position before committing to a pass direction. Sitting with one knee up, one knee down inside opponent's guard gives options for knee slice (leading knee), over-under (both options), or leg drag. The Danaher system heavily features HQ as a centralized position.",
+    "id": 88
+  },
+  {
+    "name": "X-pass",
+    "aka": [
+      "X-pass",
+      "headquarters X-pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Headquarters position",
+      "Open guard"
+    ],
+    "common_setups": [
+      "HQ \u2192 underhook near leg \u2192 step far leg back \u2192 drive X motion through \u2192 side control"
+    ],
+    "primary_counters": [
+      "Hip escape away from pass",
+      "Establish frames before X motion",
+      "Pull guard"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern no-gi BJJ",
+      "Danaher passing"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Nicky Rodriguez"
+    ],
+    "related_techniques": [
+      "Headquarters position",
+      "Knee slice pass",
+      "Over-under pass"
+    ],
+    "notes": "Transition from headquarters that creates an X-shaped body path as the passer drives through.",
+    "id": 89
+  },
+  {
+    "name": "Long step pass",
+    "aka": [
+      "Long step",
+      "combat base pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Open guard",
+      "DLR guard",
+      "RDLR guard"
+    ],
+    "common_setups": [
+      "DLR or RDLR hook present \u2192 step the hooked leg far back \u2192 drive knee through \u2192 pass to side control",
+      "Open guard \u2192 long step one leg back \u2192 collapse guard \u2192 side control"
+    ],
+    "primary_counters": [
+      "Maintain hook through the long step",
+      "Hip escape",
+      "Re-establish guard"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Modern sport BJJ",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Leandro Lo",
+      "Marcus Buchecha"
+    ],
+    "related_techniques": [
+      "DLR guard",
+      "RDLR guard",
+      "Torreando pass",
+      "Side control"
+    ],
+    "notes": "Stepping the lead leg far back to strip a DLR or RDLR hook, then driving the knee through. Simple and effective \u2014 doesn't require upper body grips.",
+    "id": 90
+  },
+  {
+    "name": "Spider guard pass",
+    "aka": [
+      "Lasso break pass",
+      "sleeve strip pass"
+    ],
+    "category": "Guard Pass",
+    "subcategory": "Passing technique",
+    "ruleset_legality": "Gi IBJJF / ADCC / Submission only",
+    "gi_nogi": "Gi only",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Spider guard",
+      "Lasso guard"
+    ],
+    "common_setups": [
+      "Spider guard \u2192 strip bicep foot \u2192 knee cut \u2192 pass",
+      "Lasso guard \u2192 step over lasso \u2192 backstep \u2192 torreando",
+      "Two-on-one sleeve strip \u2192 drive through"
+    ],
+    "primary_counters": [
+      "Re-establish sleeve grips",
+      "Triangle as bicep foot is removed",
+      "Omoplata as bicep foot is stripped"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Gi sport BJJ",
+      "IBJJF competition"
+    ],
+    "notable_practitioners": [
+      "Marcus Buchecha",
+      "Leandro Lo",
+      "Bernardo Faria"
+    ],
+    "related_techniques": [
+      "Spider guard",
+      "Lasso guard",
+      "Torreando pass",
+      "Side control"
+    ],
+    "notes": "The key to passing spider is stripping the bicep-foot connection before the guard player can react. Grip fighting to break sleeve grips is equally important. The strip and pass must be done in one continuous motion.",
+    "id": 91
+  },
+  {
+    "name": "Double leg takedown",
+    "aka": [
+      "Double leg",
+      "double",
+      "morote gari",
+      "d\u00fcplex"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Shooting takedown",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch"
+    ],
+    "common_setups": [
+      "Level change \u2192 penetration step \u2192 drive both arms through legs \u2192 drive forward",
+      "High crotch \u2192 switch to double \u2192 finish",
+      "Snap down \u2192 opponent postures \u2192 shoot double"
+    ],
+    "primary_counters": [
+      "Sprawl \u2014 drive hips to mat and redirect opponent's head",
+      "Guillotine choke on the shot",
+      "Whizzer + circle away"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "All styles",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Cael Sanderson",
+      "Henry Cejudo",
+      "Khabib Nurmagomedov"
+    ],
+    "related_techniques": [
+      "Single leg takedown",
+      "High crotch",
+      "Guard pull",
+      "Sprawl"
+    ],
+    "notes": "The most fundamental wrestling takedown. Level change drives below opponent's hips, penetration step between their legs, arms drive through both legs. Finish by driving through or lifting. Sprawl is the primary BJJ counter \u2014 hips drop, head redirected, stand-up to front headlock.",
+    "id": 92
+  },
+  {
+    "name": "Single leg takedown",
+    "aka": [
+      "Single leg",
+      "uchi mata gaeshi (partial)",
+      "single"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Shooting takedown",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch",
+      "Guard pull defense"
+    ],
+    "common_setups": [
+      "Penetration step \u2192 attack one leg \u2192 drive through or trip",
+      "Double leg attempt \u2192 opponent defends \u2192 switch to single",
+      "Opponent's lead leg presented \u2192 reach \u2192 single leg"
+    ],
+    "primary_counters": [
+      "Whizzer + hop around",
+      "Guillotine on the single",
+      "Post forearm on head \u2192 sprawl"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "All styles",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Dan Gable",
+      "Ben Askren",
+      "Jake Herbert"
+    ],
+    "related_techniques": [
+      "Double leg",
+      "High crotch",
+      "X-guard entry from single leg defense",
+      "Guillotine counter"
+    ],
+    "notes": "Attacking one leg with multiple finish options: drive through, trip the standing leg, lift and dump. The head position during a single leg critically determines success \u2014 head outside leads to easier finishes; head inside is more dangerous.",
+    "id": 93
+  },
+  {
+    "name": "High crotch",
+    "aka": [
+      "High crotch single",
+      "inside trip",
+      "high crotch double"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Shooting takedown",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch"
+    ],
+    "common_setups": [
+      "Penetration step inside \u2192 arm drives high up the crotch \u2192 transition to double or trip",
+      "Tie-up \u2192 snap down \u2192 shoot high crotch"
+    ],
+    "primary_counters": [
+      "Front headlock when head is low",
+      "Whizzer",
+      "Cross-face and redirect"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "Freestyle wrestling"
+    ],
+    "notable_practitioners": [
+      "Jordan Burroughs",
+      "Kyle Snyder"
+    ],
+    "related_techniques": [
+      "Double leg",
+      "Single leg",
+      "Front headlock",
+      "Snap down"
+    ],
+    "notes": "The arm drives inside the leg and up into the crotch area \u2014 higher than a standard single leg. Creates inside position and can transition to double leg or leg trip. Excellent in no-gi where underhooks are critical.",
+    "id": 94
+  },
+  {
+    "name": "Arm drag to back",
+    "aka": [
+      "Arm drag",
+      "arm drag takedown",
+      "arm pull"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Clinch technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Butterfly guard",
+      "Seated guard"
+    ],
+    "common_setups": [
+      "Grip opponent's sleeve/wrist \u2192 pull while stepping to the side \u2192 get behind for back take",
+      "Butterfly guard \u2192 arm drag \u2192 come up behind",
+      "Clinch \u2192 arm drag \u2192 circle behind"
+    ],
+    "primary_counters": [
+      "Step with the drag \u2014 don't let them get behind",
+      "Counter arm drag",
+      "Whizzer to block the circle"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "No-gi BJJ",
+      "Wrestling-base BJJ",
+      "Marcelo Garcia system"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Matt Serra",
+      "Jon Jones"
+    ],
+    "related_techniques": [
+      "Back mount",
+      "Butterfly guard",
+      "Double leg",
+      "Rear naked choke"
+    ],
+    "notes": "Marcelo Garcia's signature technique. Two-on-one or sleeve grip pulls the arm across, creating a lane to step behind. Can be executed from standing, seated guard, or butterfly guard. Creates back take or at minimum a dominant angle for a shot.",
+    "id": 95
+  },
+  {
+    "name": "Snap down",
+    "aka": [
+      "Head snap",
+      "front headlock entry",
+      "snap down"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Clinch technique",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Collar tie"
+    ],
+    "common_setups": [
+      "Collar tie \u2192 snap head down \u2192 opponent's posture breaks \u2192 attack from front headlock",
+      "Bicep tie \u2192 snap \u2192 front headlock",
+      "Block shot \u2192 snap head down \u2192 front headlock"
+    ],
+    "primary_counters": [
+      "Posture up before snap connects",
+      "Sit out",
+      "Come up to full guard pull"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "No-gi BJJ",
+      "MMA"
+    ],
+    "notable_practitioners": [
+      "Marcelo Garcia",
+      "Frank Mir"
+    ],
+    "related_techniques": [
+      "Front headlock",
+      "Guillotine",
+      "D'Arce choke",
+      "Anaconda choke"
+    ],
+    "notes": "Snapping the head down breaks posture and creates the front headlock position. From front headlock, multiple attacks open: guillotine, D'Arce, anaconda. Essential in no-gi for disrupting an opponent's posture and setting up submissions or takedowns.",
+    "id": 96
+  },
+  {
+    "name": "Osoto gari",
+    "aka": [
+      "Large outer reap",
+      "outside leg reap",
+      "osoto gari"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Judo throw",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch"
+    ],
+    "common_setups": [
+      "Grip lapel and sleeve \u2192 step close \u2192 reap outside leg back \u2192 lean opponent backward",
+      "Off-balance backward \u2192 drive shoulder in \u2192 reap leg"
+    ],
+    "primary_counters": [
+      "Step back with the reaping leg",
+      "Counter osoto",
+      "Sprawl angle"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Judo base BJJ",
+      "Gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Masahiko Kimura",
+      "Neil Adams"
+    ],
+    "related_techniques": [
+      "Kouchi gari",
+      "Ouchi gari",
+      "Harai goshi"
+    ],
+    "notes": "Classic judo reap. The reaping leg sweeps the opponent's outside supporting leg backward while the upper body pushes them backward. One of the most powerful throws in judo \u2014 can produce a direct ippon. From BJJ perspective, follow up directly into side control.",
+    "id": 97
+  },
+  {
+    "name": "Seoi nage",
+    "aka": [
+      "Shoulder throw",
+      "ippon seoi nage",
+      "seoi nage"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Judo throw",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Gi clinch"
+    ],
+    "common_setups": [
+      "Sleeve and lapel grip \u2192 turn in \u2192 hips under opponent \u2192 load them on back \u2192 forward throw",
+      "Gripping arm under opponent's arm \u2192 throw over shoulder"
+    ],
+    "primary_counters": [
+      "Sprawl over the throw",
+      "Counter to back take",
+      "Hand post"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Judo base BJJ",
+      "Gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Tadahiro Nomura",
+      "Kosei Inoue"
+    ],
+    "related_techniques": [
+      "O-goshi",
+      "Tai otoshi",
+      "Uchi mata"
+    ],
+    "notes": "Throw loads opponent onto the back and throws them forward. Two variations: standard (arm under armpit) and ippon seoi nage (arm threads through). Very high percentage at the elite judo level. In BJJ, creates direct access to mount after the throw.",
+    "id": 98
+  },
+  {
+    "name": "Uchi mata",
+    "aka": [
+      "Inner thigh throw",
+      "uchi mata"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Judo throw",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch"
+    ],
+    "common_setups": [
+      "Sleeve and lapel grip \u2192 entry \u2192 inner thigh kick up between opponent's legs \u2192 throw forward",
+      "Setup with several other throws \u2192 opponent adjusts \u2192 uchi mata"
+    ],
+    "primary_counters": [
+      "Step back and out",
+      "Counter to uchi mata",
+      "Hikkomi gaeshi"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Judo base BJJ",
+      "Gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Yasuhiro Yamashita",
+      "Ilias Iliadis"
+    ],
+    "related_techniques": [
+      "Harai goshi",
+      "Seoi nage",
+      "Kouchi gari"
+    ],
+    "notes": "One of the most powerful and versatile judo throws. The attacking leg sweeps up between opponent's legs and through their thighs. Works in many directions and from many gripping positions. Requires substantial technique to execute \u2014 not beginner-appropriate.",
+    "id": 99
+  },
+  {
+    "name": "O-goshi",
+    "aka": [
+      "Major hip throw",
+      "hip throw",
+      "o-goshi"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Judo throw",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch"
+    ],
+    "common_setups": [
+      "Arm around waist or grip \u2192 turn hips under \u2192 load weight \u2192 hip throw forward"
+    ],
+    "primary_counters": [
+      "Sprawl over",
+      "Block with hip",
+      "Counter to back"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Judo base BJJ",
+      "Traditional BJJ"
+    ],
+    "notable_practitioners": [
+      "Jigoro Kano"
+    ],
+    "related_techniques": [
+      "Seoi nage",
+      "Harai goshi",
+      "Uchi mata"
+    ],
+    "notes": "The foundational hip throw in judo \u2014 one of the first throws learned. Hips go below opponent's center of gravity, load their weight, throw forward over the hip. Direct to mount after successful throw in BJJ.",
+    "id": 100
+  },
+  {
+    "name": "Kouchi gari",
+    "aka": [
+      "Small inner reap",
+      "ankle reap",
+      "kouchi gari"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Judo throw",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing",
+      "Clinch"
+    ],
+    "common_setups": [
+      "Grip \u2192 reap inside ankle of opponent's lead foot \u2192 pull them forward over the reap",
+      "Setup combination with osoto \u2192 kouchi"
+    ],
+    "primary_counters": [
+      "Step the reaping leg forward",
+      "Hop over the reap"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Judo base BJJ",
+      "Traditional BJJ"
+    ],
+    "notable_practitioners": [
+      "Neil Adams",
+      "Toshihiko Koga"
+    ],
+    "related_techniques": [
+      "Osoto gari",
+      "Ouchi gari",
+      "Ankle pick"
+    ],
+    "notes": "Small reap to the inside ankle. Works best as a combination technique or when opponent steps forward. Simpler mechanics than major throws \u2014 good for BJJ practitioners who want a basic judo throw entry.",
+    "id": 101
+  },
+  {
+    "name": "Imanari roll",
+    "aka": [
+      "Flying ashi garami",
+      "Imanari roll entry"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Leg lock entry",
+    "ruleset_legality": "All (technique legal; resulting leg lock may be restricted)",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing"
+    ],
+    "common_setups": [
+      "Standing \u2192 spinning/cartwheel entry to ashi garami or heel hook position from standing"
+    ],
+    "primary_counters": [
+      "Jump over the roll",
+      "Step back before rotation completes",
+      "Sprawl"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Elite",
+    "style_association": [
+      "No-gi submission wrestling",
+      "Leg lock systems"
+    ],
+    "notable_practitioners": [
+      "Masakazu Imanari",
+      "Eddie Cummings",
+      "Gary Tonon"
+    ],
+    "related_techniques": [
+      "Ashi garami",
+      "Heel hook",
+      "Ankle lock"
+    ],
+    "notes": "Named after Masakazu 'Tobikan Judan' Imanari. A spinning or cartwheel motion from standing that lands in ashi garami or similar leg entanglement. Spectacular and effective at elite levels. Requires significant practice to execute safely.",
+    "id": 102
+  },
+  {
+    "name": "Guard pull",
+    "aka": [
+      "Pulling guard",
+      "jumping guard",
+      "seated guard entry"
+    ],
+    "category": "Takedown & Throw",
+    "subcategory": "Guard entry",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing"
+    ],
+    "common_setups": [
+      "Grip opponent \u2192 sit to guard (seated pull)",
+      "Grip \u2192 jump \u2192 close guard in air",
+      "Collar-sleeve grips established \u2192 pull to collar-sleeve guard"
+    ],
+    "primary_counters": [
+      "Immediately pass \u2014 sitting to guard position before guard is established",
+      "Stay standing and pass",
+      "Turn away and not allow collar grips"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Sport BJJ",
+      "IBJJF gi competition"
+    ],
+    "notable_practitioners": [
+      "Rafael Mendes",
+      "Paulo Miyao",
+      "Cobrinha"
+    ],
+    "related_techniques": [
+      "Closed guard",
+      "Open guard",
+      "Collar-sleeve guard",
+      "DLR guard"
+    ],
+    "notes": "Common in sport BJJ to establish a preferred guard position. Controversial in self-defense contexts \u2014 putting yourself on your back has tactical disadvantages outside of sport. In IBJJF, pulling guard means you are on the bottom for points. The seated pull is preferred over jumping guard as it's safer and maintains more control.",
+    "id": 103
+  },
+  {
+    "name": "Upa / bridge and roll",
+    "aka": [
+      "Upa escape",
+      "trap and roll",
+      "bridge and roll",
+      "mount escape bridge"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Mount escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Mount bottom"
+    ],
+    "common_setups": [
+      "Mount \u2192 trap one arm and foot on same side \u2192 bridge explosively \u2192 roll to top",
+      "High mount \u2192 bridge when opponent leans \u2192 roll"
+    ],
+    "primary_counters": [
+      "Post the free arm",
+      "Move hips to the side of the bridge",
+      "Go to high mount before trap is established"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Traditional BJJ"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Royce Gracie"
+    ],
+    "related_techniques": [
+      "Mount escape elbow-knee",
+      "Mount position",
+      "Half guard recovery"
+    ],
+    "notes": "The fundamental mount escape. Trap the arm and same-side foot, then bridge explosively to one side. The trapped foot prevents the passer from posting to stop the roll. Must bridge at a diagonal angle \u2014 straight bridge rarely works. Best executed before opponent establishes high mount.",
+    "id": 104
+  },
+  {
+    "name": "Elbow-knee escape",
+    "aka": [
+      "Shrimping escape",
+      "elbow escape",
+      "knee-elbow escape from mount"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Mount escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Mount bottom",
+      "Side control bottom"
+    ],
+    "common_setups": [
+      "Mount \u2192 frame with elbows against hips \u2192 shrimp to side \u2192 knee into space \u2192 recover guard",
+      "Create space with bridge \u2192 insert knee \u2192 full guard or half guard"
+    ],
+    "primary_counters": [
+      "S-mount to maintain position when elbow pushes in",
+      "Drive the knee back down with shin",
+      "Chest-to-chest pressure to prevent shrimping"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "Traditional BJJ"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Roger Gracie"
+    ],
+    "related_techniques": [
+      "Mount bottom",
+      "Half guard recovery",
+      "Full guard recovery",
+      "Bridge and roll"
+    ],
+    "notes": "The second fundamental mount escape \u2014 frame and shrimp. Create space with a frame on the hips, shrimp sideways, insert knee to create half guard or full guard. Often combined with bridge \u2014 bridge to create space, then immediately shrimp.",
+    "id": 105
+  },
+  {
+    "name": "Side control escape",
+    "aka": [
+      "Side control escape",
+      "guard recovery from side control"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Side control escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Side control bottom"
+    ],
+    "common_setups": [
+      "Frame against neck and hip \u2192 shrimp away \u2192 knee to half guard or full guard",
+      "Bridge to create space \u2192 turn into opponent \u2192 come to knees",
+      "Underhook near arm \u2192 sit up \u2192 come to knees \u2192 turtle or shots"
+    ],
+    "primary_counters": [
+      "Crossface to prevent framing and shrimping",
+      "Underhook to flatten",
+      "Move to mount when bridge occurs"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Keenan Cornelius"
+    ],
+    "related_techniques": [
+      "Side control top",
+      "Half guard recovery",
+      "Turtle position",
+      "Guard recovery"
+    ],
+    "notes": "Frame under the chin and on the hip simultaneously \u2014 one frame each. Shrimp away from the frame to create space. Coming to knees (turtle) is often safer than trying to recover guard directly. The underhook route: underhook near arm \u2192 sit up \u2192 technical stand-up or shot.",
+    "id": 106
+  },
+  {
+    "name": "Back escape",
+    "aka": [
+      "Back mount escape",
+      "seatbelt strip escape"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Back escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Back mount bottom"
+    ],
+    "common_setups": [
+      "Seatbelt grip \u2192 two-on-one the top arm \u2192 strip it \u2192 shoulder walk \u2192 turn to face",
+      "Hip escape: pinch knees \u2192 slide hips out to one side \u2192 face opponent \u2192 guard"
+    ],
+    "primary_counters": [
+      "Re-establish seatbelt grip",
+      "Squeeze hooks to prevent hip slide",
+      "Move to body triangle to prevent hip escape"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "All styles"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Gordon Ryan (teaching)"
+    ],
+    "related_techniques": [
+      "Back mount",
+      "Body triangle",
+      "Rear naked choke defense",
+      "Guard recovery"
+    ],
+    "notes": "Strip the top seatbelt arm using two-on-one grip, then shoulder walk to face opponent \u2014 or hip escape to slide out sideways. The timing must be precise \u2014 defending the choke while escaping simultaneously. Always keep chin tucked to prevent RNC. Sliding out to the side of the bottom hook is the most common successful route.",
+    "id": 107
+  },
+  {
+    "name": "Granby roll",
+    "aka": [
+      "Granby roll",
+      "technical stand-up roll",
+      "shoulder roll escape"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Guard recovery / back escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Turtle",
+      "Side control bottom",
+      "Back mount"
+    ],
+    "common_setups": [
+      "Turtle \u2192 opponent attacks \u2192 invert forward over shoulder \u2192 come to guard",
+      "Side control \u2192 create space \u2192 granby roll to guard",
+      "Back mount \u2192 slip hooks \u2192 granby away"
+    ],
+    "primary_counters": [
+      "Maintain weight on top of opponent through the roll",
+      "Circle with the roll to stay on top",
+      "Block with hips during the roll"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "Turtle defense specialists"
+    ],
+    "notable_practitioners": [
+      "Jake Shields",
+      "Keenan Cornelius"
+    ],
+    "related_techniques": [
+      "Turtle position",
+      "Side control escape",
+      "Guard recovery",
+      "Back escape"
+    ],
+    "notes": "A forward shoulder roll that creates distance and angle. Named after Granby wrestling program. Must roll over the shoulder at a diagonal \u2014 not straight forward. Creates enough space to come to guard or to create a scramble. Essential skill for defending turtle attacks.",
+    "id": 108
+  },
+  {
+    "name": "Hitchhiker escape",
+    "aka": [
+      "Hitchhiker escape",
+      "armbar escape roll-out"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Submission escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Elbow",
+    "position_entered_from": [
+      "Armbar defense"
+    ],
+    "common_setups": [
+      "Armbar locked \u2192 rotate thumb toward opponent \u2192 roll toward the thumb direction \u2192 come on top"
+    ],
+    "primary_counters": [
+      "Adjust angle to prevent rotation",
+      "Squeeze knees to keep arm trapped",
+      "Finish before rotation occurs"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "All styles",
+      "Competitive BJJ"
+    ],
+    "notable_practitioners": [
+      "Keenan Cornelius"
+    ],
+    "related_techniques": [
+      "Armbar",
+      "Guard recovery",
+      "Mount escape"
+    ],
+    "notes": "When caught in armbar, rotating the arm so the thumb points toward the opponent allows a roll-through escape. The arm momentarily faces a dangerous angle \u2014 must execute smoothly to avoid injury. Timing is crucial \u2014 too early and opponent adjusts; too late and elbow injury occurs.",
+    "id": 109
+  },
+  {
+    "name": "Leg entanglement escape",
+    "aka": [
+      "Heel hook defense",
+      "ashi garami escape",
+      "knee line defense"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Leg lock defense",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Ashi garami bottom",
+      "Heel hook defense"
+    ],
+    "common_setups": [
+      "Heel hook threatened \u2192 engage the leg \u2192 step over opponent's top leg \u2192 re-shell",
+      "Ankle lock threatened \u2192 sit up and turn hips into opponent",
+      "50/50 escape \u2192 disengage and create distance"
+    ],
+    "primary_counters": [
+      "Maintain position",
+      "Finish quickly before defense is established"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Danaher leg lock defense",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan (teaching)",
+      "John Danaher (teaching)"
+    ],
+    "related_techniques": [
+      "Heel hook",
+      "Ashi garami",
+      "Ankle lock",
+      "50/50"
+    ],
+    "notes": "The fundamental heel hook defense is the step-over / re-shell: when heel hook is threatened, step the free leg over the opponent's top leg and rotate the body to remove the heel cup. The knee line concept \u2014 protecting the knee from rotation \u2014 is the core principle. Never pull the foot away from a heel hook; rotate the whole body.",
+    "id": 110
+  },
+  {
+    "name": "Sit-out / switch",
+    "aka": [
+      "Sit-out",
+      "stand-up in base",
+      "switch wrestling escape"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Turtle escape",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Turtle",
+      "Referee's position (wrestling)"
+    ],
+    "common_setups": [
+      "Turtle \u2192 post foot \u2192 sit through away from opponent \u2192 come to standing or seated guard",
+      "Referee position bottom \u2192 explosively sit through and face opponent"
+    ],
+    "primary_counters": [
+      "Maintain chest-to-back contact",
+      "Block with hips",
+      "Back step to follow"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Wrestling-base BJJ",
+      "No-gi BJJ"
+    ],
+    "notable_practitioners": [
+      "Jake Shields",
+      "Ben Askren"
+    ],
+    "related_techniques": [
+      "Turtle position",
+      "Guard recovery",
+      "Granby roll",
+      "Technical stand-up"
+    ],
+    "notes": "Pure wrestling escape from turtle. Post one hand and one foot, then drive through to a sitting position facing away from opponent, or continue to a full stand. Highly effective when opponent is riding on top of turtle without a full back control.",
+    "id": 111
+  },
+  {
+    "name": "Technical stand-up",
+    "aka": [
+      "Technical stand-up",
+      "base stand-up"
+    ],
+    "category": "Escape & Recovery",
+    "subcategory": "Guard recovery / standing",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Bottom guard",
+      "Seated",
+      "Turtle"
+    ],
+    "common_setups": [
+      "Seated guard \u2192 post one hand \u2192 foot steps up on same side \u2192 stand up in base",
+      "Guard bottom \u2192 push knee \u2192 create space \u2192 technical stand-up"
+    ],
+    "primary_counters": [
+      "Chase and maintain connection during stand-up",
+      "Drive into opponent during stand-up",
+      "Immediate takedown as they stand"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "All styles",
+      "MMA",
+      "Self-defense"
+    ],
+    "notable_practitioners": [
+      "Anderson Silva",
+      "Jon Jones"
+    ],
+    "related_techniques": [
+      "Takedown defense",
+      "Guard recovery",
+      "Sit-up guard"
+    ],
+    "notes": "The fundamental way to return to standing from the ground. Post the hand, step the same-side foot up, then drive from the heel to stand while keeping your hand on the mat for base. The hand comes off the mat last \u2014 maintaining base throughout.",
+    "id": 112
+  },
+  {
+    "name": "Traditional / Gracie BJJ",
+    "aka": [
+      "Gracie BJJ",
+      "self-defense BJJ",
+      "traditional jiu-jitsu"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Complete system",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "Closed guard as primary offense",
+      "Mount as primary top submission platform",
+      "Self-defense scenarios \u2014 clinch, standing, groundwork"
+    ],
+    "primary_counters": [
+      "Sport-specialized games with narrow technical focus"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Beginner",
+    "style_association": [
+      "Gracie family",
+      "Helio Gracie",
+      "Carlos Gracie"
+    ],
+    "notable_practitioners": [
+      "Rickson Gracie",
+      "Roger Gracie",
+      "Royce Gracie",
+      "Ryron Gracie"
+    ],
+    "related_techniques": [
+      "Closed guard",
+      "Mount",
+      "Rear naked choke",
+      "Americana",
+      "Self-defense curriculum"
+    ],
+    "notes": "The original system developed by the Gracie family from Judo and jiu-jitsu. Emphasizes leverage and technique over athleticism, making it effective for smaller practitioners. Prioritizes self-defense scenarios. Still taught at Gracie academies worldwide. Roger Gracie is considered the purest expression of traditional Gracie BJJ at world-class competition level.",
+    "id": 113
+  },
+  {
+    "name": "Sport BJJ (IBJJF)",
+    "aka": [
+      "Competition BJJ",
+      "sport jiu-jitsu",
+      "points BJJ"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Competitive system",
+    "ruleset_legality": "Gi IBJJF / No-gi IBJJF",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "Guard pulling \u2192 offensive guard game",
+      "Guard passing \u2192 top control \u2192 submissions",
+      "Strategic points accumulation"
+    ],
+    "primary_counters": [
+      "Submission-only game \u2014 IBJJF allows stalling tactics"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "IBJJF competitors",
+      "Most major academies worldwide"
+    ],
+    "notable_practitioners": [
+      "Marcus Buchecha",
+      "Leandro Lo",
+      "Roger Gracie",
+      "Beatriz Mesquita"
+    ],
+    "related_techniques": [
+      "All gi techniques",
+      "Guard systems",
+      "Passing systems"
+    ],
+    "notes": "The dominant competitive format globally. Points awarded for: takedown (2), sweep (2), knee on belly (2), mount (4), back control (4), guard pass (3). Heel hooks banned at most levels. Stalling and strategic play around points is common \u2014 sometimes criticized for producing non-finishing matches. World Championship is the gold standard.",
+    "id": 114
+  },
+  {
+    "name": "ADCC / submission wrestling system",
+    "aka": [
+      "ADCC game",
+      "no-gi submission wrestling",
+      "ADCC rules"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Competitive system",
+    "ruleset_legality": "ADCC",
+    "gi_nogi": "No-gi only",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "Takedowns valued \u2014 no guard pull stalling",
+      "Heel hooks and leg locks integral",
+      "Submission finish prioritized"
+    ],
+    "primary_counters": [
+      "IBJJF-focused game with no leg lock or takedown development"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Elite",
+    "style_association": [
+      "Danaher Death Squad",
+      "ADCC champions"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Marcelo Garcia",
+      "Davi Ramos",
+      "Kaynan Duarte"
+    ],
+    "related_techniques": [
+      "All no-gi techniques",
+      "Leg lock systems",
+      "Takedowns"
+    ],
+    "notes": "The most prestigious no-gi competition in the world. No points in first half \u2014 submission only. Points scored in second half include takedowns. Heel hooks legal for adults. Produces the most well-rounded grapplers since takedowns, guard, passing, and leg locks are all required. Gordon Ryan is widely considered the GOAT of ADCC competition.",
+    "id": 115
+  },
+  {
+    "name": "Danaher Death Squad system",
+    "aka": [
+      "DDS",
+      "Danaher system",
+      "New Wave"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Modern system",
+    "ruleset_legality": "ADCC / Submission only",
+    "gi_nogi": "No-gi primary",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "RDLR \u2192 SLX \u2192 ashi garami \u2192 heel hook system",
+      "Back take system via arm drag / snap down / leg entanglements",
+      "Passing: leg drag \u2192 headquarters \u2192 knee slice"
+    ],
+    "primary_counters": [
+      "Guard pulling / IBJJF game with no leg lock exposure"
+    ],
+    "risk_level": "High",
+    "skill_level": "Elite",
+    "style_association": [
+      "John Danaher",
+      "Gordon Ryan",
+      "Eddie Cummings",
+      "Craig Jones",
+      "Gary Tonon"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "John Danaher",
+      "Eddie Cummings",
+      "Craig Jones"
+    ],
+    "related_techniques": [
+      "Ashi garami",
+      "Heel hook",
+      "Saddle",
+      "Back mount",
+      "RDLR"
+    ],
+    "notes": "John Danaher systematized leg locks and back takes into the most successful competitive system in modern no-gi grappling history. Key innovations: treating leg locks as a positional system (not just opportunistic), the knee line concept, systematic back attack sequences. Gordon Ryan is the primary practitioner. The system has revolutionized no-gi BJJ globally.",
+    "id": 116
+  },
+  {
+    "name": "10th Planet Jiu-Jitsu",
+    "aka": [
+      "10th Planet",
+      "Eddie Bravo system",
+      "rubber guard system"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Modern system",
+    "ruleset_legality": "Submission only primary",
+    "gi_nogi": "No-gi primary",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "Rubber guard \u2192 mission control \u2192 gogoplata / triangle / omoplata",
+      "Lockdown half guard \u2192 old school / electric chair / back take",
+      "Twister system from back"
+    ],
+    "primary_counters": [
+      "Gi game \u2014 lockdown less effective in gi",
+      "Strong posture game"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Eddie Bravo",
+      "10th Planet academies worldwide"
+    ],
+    "notable_practitioners": [
+      "Eddie Bravo",
+      "Geo Martinez",
+      "Richie Martinez",
+      "Tony Ferguson"
+    ],
+    "related_techniques": [
+      "Rubber guard",
+      "Lockdown",
+      "Twister",
+      "Gogoplata",
+      "Electric chair"
+    ],
+    "notes": "Eddie Bravo's revolutionary no-gi system developed from his ADCC 2003 win over Royler Gracie using the twister. Built on unique nomenclature and concepts: mission control, rubber guard, lockdown, twister. Highly influential in MMA \u2014 Tony Ferguson is the most prominent MMA practitioner. 10th Planet has hundreds of affiliates worldwide.",
+    "id": 117
+  },
+  {
+    "name": "Pressure / top game system",
+    "aka": [
+      "Pressure passing",
+      "top game BJJ",
+      "smash and pass"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Passing / control system",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any standing or top position"
+    ],
+    "common_setups": [
+      "Heavy crossface and underhook control",
+      "Flatten opponent \u2192 smash pass \u2192 side control \u2192 mount",
+      "Pressure-based passing: over-under, knee slice, knee-on-belly"
+    ],
+    "primary_counters": [
+      "Active, flexible guard game with multiple sweeps",
+      "Standing and circling opponent"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Xande Ribeiro system",
+      "Bernardo Faria system",
+      "Tom DeBlass"
+    ],
+    "notable_practitioners": [
+      "Xande Ribeiro",
+      "Bernardo Faria",
+      "Tom DeBlass",
+      "Rodolfo Vieira"
+    ],
+    "related_techniques": [
+      "Over-under pass",
+      "Knee slice pass",
+      "Smash pass",
+      "Side control",
+      "Mount"
+    ],
+    "notes": "Philosophy: control position through weight and pressure before seeking submission. Top practitioners in this style are often physically strong and heavy \u2014 they use gravity as a weapon. Highly effective in gi and at heavier weight classes. Less dependent on flexibility or agility than open guard / inversion games.",
+    "id": 118
+  },
+  {
+    "name": "Leg lock system (modern)",
+    "aka": [
+      "Leg lock game",
+      "lower body attack system",
+      "heel hook game"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Submission system",
+    "ruleset_legality": "ADCC / Submission only",
+    "gi_nogi": "No-gi primary",
+    "body_target": "Knee",
+    "position_entered_from": [
+      "Any leg entanglement"
+    ],
+    "common_setups": [
+      "RDLR \u2192 SLX / ashi \u2192 heel hook sequence",
+      "Passing attempt caught \u2192 leg entanglement entered",
+      "Guard pull directly to ashi garami"
+    ],
+    "primary_counters": [
+      "Leg lock defense / knee line concept",
+      "Jump over to avoid ashi entries",
+      "Strong passing game to avoid guard leg lock entries"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Danaher Death Squad",
+      "Craig Jones system",
+      "Lachlan Giles"
+    ],
+    "notable_practitioners": [
+      "Gordon Ryan",
+      "Craig Jones",
+      "Lachlan Giles",
+      "Nicky Rodriguez"
+    ],
+    "related_techniques": [
+      "Heel hook",
+      "Ashi garami",
+      "Saddle",
+      "50/50",
+      "Kneebar",
+      "Toehold"
+    ],
+    "notes": "The systematic approach to leg locks as positions rather than opportunistic attacks. Key insight: the position (ashi garami, saddle) matters more than the specific submission \u2014 from a dominant leg position, multiple submissions are available. Completely transformed no-gi BJJ over the 2015-2025 decade.",
+    "id": 119
+  },
+  {
+    "name": "Modern DLR / berimbolo system",
+    "aka": [
+      "DLR system",
+      "Mendes system",
+      "berimbolo game"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Guard system",
+    "ruleset_legality": "Gi IBJJF / All",
+    "gi_nogi": "Gi primary",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any seated guard"
+    ],
+    "common_setups": [
+      "Collar-sleeve \u2192 DLR hook \u2192 berimbolo \u2192 back take",
+      "DLR \u2192 sweep or back take",
+      "Multiple inversion sequences from DLR"
+    ],
+    "primary_counters": [
+      "Specific anti-berimbolo passing",
+      "Pressure passing to avoid DLR entry"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "Mendes Brothers",
+      "Miyao Brothers",
+      "Art of Jiu-Jitsu"
+    ],
+    "notable_practitioners": [
+      "Rafael Mendes",
+      "Guilherme Mendes",
+      "Paulo Miyao",
+      "Joao Miyao"
+    ],
+    "related_techniques": [
+      "De La Riva guard",
+      "Berimbolo",
+      "Collar-sleeve guard",
+      "Back take"
+    ],
+    "notes": "The Mendes Brothers and subsequently the Miyao Brothers transformed gi competition with systematic berimbolo and DLR-based back takes. This system dominated IBJJF competition from roughly 2012-2018. Required high flexibility and technical precision \u2014 not accessible to beginners. Still highly relevant at the elite level.",
+    "id": 120
+  },
+  {
+    "name": "Wrestling-base BJJ",
+    "aka": [
+      "Wrestling BJJ",
+      "top pressure game",
+      "takedown BJJ"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Complete system",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "Takedown \u2192 top position \u2192 pressure pass \u2192 submissions",
+      "Dogfight / WT half back take system",
+      "Cradle and mat returns"
+    ],
+    "primary_counters": [
+      "Active, technical guard game"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Wrestlers transitioning to BJJ",
+      "MMA fighters"
+    ],
+    "notable_practitioners": [
+      "Ben Askren",
+      "Khabib Nurmagomedov",
+      "Jake Shields",
+      "Matt Hughes"
+    ],
+    "related_techniques": [
+      "Double leg",
+      "Single leg",
+      "Dogfight",
+      "WT half guard",
+      "Arm drag"
+    ],
+    "notes": "Wrestling credentials translate powerfully into BJJ \u2014 takedown ability forces opponents to engage from bottom. Wrestling-base BJJers typically have superior top pressure and mat returns. The dogfight/WT half position is where wrestling and BJJ intersect most naturally. Most dominant MMA grappling style historically.",
+    "id": 121
+  },
+  {
+    "name": "Judo base BJJ",
+    "aka": [
+      "Judo BJJ",
+      "throwing BJJ"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Complete system",
+    "ruleset_legality": "All",
+    "gi_nogi": "Gi primary",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Standing"
+    ],
+    "common_setups": [
+      "Grips \u2192 throw \u2192 immediate transition to newaza (ground)",
+      "Osoto gari \u2192 side control",
+      "Seoi nage \u2192 mount transition"
+    ],
+    "primary_counters": [
+      "Guard pulling to negate throwing game",
+      "No-gi context removes grip advantage"
+    ],
+    "risk_level": "Medium",
+    "skill_level": "Intermediate",
+    "style_association": [
+      "Judo crossover practitioners",
+      "Gi BJJ specialists"
+    ],
+    "notable_practitioners": [
+      "Ronda Rousey",
+      "Hector Lombard",
+      "Travis Stevens"
+    ],
+    "related_techniques": [
+      "Osoto gari",
+      "Seoi nage",
+      "O-goshi",
+      "Uchi mata",
+      "Harai goshi"
+    ],
+    "notes": "Judoka who transition to BJJ bring world-class throwing and grip-fighting. The transition from throw to ground is the key skill gap \u2014 judo newaza rules are more restrictive than BJJ, so judoka must develop their ground game. Throws are extremely difficult to defend against from trained judoka.",
+    "id": 122
+  },
+  {
+    "name": "Submission only / EBI ruleset game",
+    "aka": [
+      "Sub only",
+      "EBI game",
+      "overtime rules"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Competitive system",
+    "ruleset_legality": "Submission only",
+    "gi_nogi": "No-gi primary",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Any"
+    ],
+    "common_setups": [
+      "Leg locks as primary weapons",
+      "Back takes as primary control",
+      "Overtime tiebreakers: back mount defense vs escape"
+    ],
+    "primary_counters": [
+      "Stall-heavy points-based game"
+    ],
+    "risk_level": "High",
+    "skill_level": "Advanced",
+    "style_association": [
+      "Eddie Bravo Invitational",
+      "Polaris",
+      "Who's #1",
+      "Kasai"
+    ],
+    "notable_practitioners": [
+      "Eddie Cummings",
+      "Garry Tonon",
+      "Craig Jones",
+      "Geo Martinez"
+    ],
+    "related_techniques": [
+      "All submission techniques",
+      "Leg lock systems",
+      "Back mount system"
+    ],
+    "notes": "EBI overtime format: if no submission in regulation, combatants go to overtime alternating between spider web (offense) and back mount (offense). First to submit or escape wins. Emphasizes submission finishing and escape ability over points strategy. Has produced some of the most exciting and technically rich matches in grappling history.",
+    "id": 123
+  },
+  {
+    "name": "Open guard specialist system",
+    "aka": [
+      "Open guard game",
+      "multiple guard layers"
+    ],
+    "category": "Style & Meta-system",
+    "subcategory": "Guard system",
+    "ruleset_legality": "All",
+    "gi_nogi": "Both",
+    "body_target": "Full body",
+    "position_entered_from": [
+      "Guard bottom"
+    ],
+    "common_setups": [
+      "Multiple interconnected guard systems \u2014 DLR, spider, butterfly, X-guard",
+      "Guard transitions to deny passing",
+      "Attacks from multiple guard angles"
+    ],
+    "primary_counters": [
+      "Pressure passing \u2014 slow the guard down",
+      "Submission threats that penalize guard play (wristlock, calf slicer)"
+    ],
+    "risk_level": "Low",
+    "skill_level": "Elite",
+    "style_association": [
+      "Cobrinha",
+      "Rafael Mendes",
+      "Lucas Lepri system"
+    ],
+    "notable_practitioners": [
+      "Cobrinha",
+      "Rafael Mendes",
+      "Michael Langhi"
+    ],
+    "related_techniques": [
+      "De La Riva guard",
+      "Spider guard",
+      "Butterfly guard",
+      "X-guard",
+      "Collar-sleeve"
+    ],
+    "notes": "Philosophy: maintain guard through transitions between multiple systems rather than committing to one. Each guard type addresses specific pass attempts. Cobrinha is perhaps the master of this approach \u2014 fluently transitioning between guards while constantly threatening sweeps and submissions.",
+    "id": 124
+  }
+]

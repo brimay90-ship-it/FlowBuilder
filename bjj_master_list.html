@@ -1,0 +1,423 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-sans); }
+
+.search-bar {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 0.5px solid var(--color-border-secondary);
+  border-radius: var(--border-radius-lg);
+  background: var(--color-background-primary);
+  color: var(--color-text-primary);
+  margin-bottom: 16px;
+}
+.search-bar:focus { outline: none; border-color: var(--color-border-primary); }
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.tab {
+  padding: 5px 12px;
+  font-size: 12px;
+  border: 0.5px solid var(--color-border-secondary);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: var(--font-sans);
+}
+.tab:hover { background: var(--color-background-secondary); color: var(--color-text-primary); }
+.tab.active { background: var(--color-text-primary); color: var(--color-background-primary); border-color: var(--color-text-primary); }
+
+.section { margin-bottom: 20px; }
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+}
+.section-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+.section-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.items-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--border-radius-md);
+  background: var(--color-background-primary);
+  cursor: pointer;
+  transition: all 0.15s;
+  flex: 0 0 auto;
+}
+.item:hover { border-color: var(--color-border-primary); background: var(--color-background-secondary); }
+
+.item-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+.item-name { font-size: 13px; color: var(--color-text-primary); }
+.item-sub { font-size: 11px; color: var(--color-text-secondary); margin-top: 1px; }
+
+.no-results { 
+  text-align: center; 
+  padding: 32px; 
+  color: var(--color-text-secondary); 
+  font-size: 14px; 
+}
+
+.stats-bar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+.stat strong { color: var(--color-text-primary); font-weight: 500; }
+</style>
+
+<div style="padding: 16px 0;">
+<input class="search-bar" id="search" placeholder="Search moves, submissions, positions..." oninput="render()">
+
+<div class="tabs" id="tabs"></div>
+
+<div class="stats-bar" id="stats"></div>
+
+<div id="content"></div>
+</div>
+
+<script>
+const data = [
+  {
+    id: "submissions-chokes",
+    label: "Chokes",
+    color: "#A32D2D",
+    bg: "#FCEBEB",
+    dot: "#E24B4A",
+    items: [
+      { name: "Rear naked choke", sub: "RNC — blood / air" },
+      { name: "Guillotine", sub: "High elbow, low, arm-in variants" },
+      { name: "Anaconda", sub: "Arm-in front headlock" },
+      { name: "D'Arce / Brabo", sub: "Arm-out front headlock" },
+      { name: "Triangle", sub: "Front, rear, side variants" },
+      { name: "Bow & arrow", sub: "Gi — collar + leg" },
+      { name: "Ezekiel", sub: "Gi / no-gi sleeve choke" },
+      { name: "Clock choke", sub: "Turtle / back mount" },
+      { name: "Baseball bat choke", sub: "Cross-grip collar" },
+      { name: "Bread cutter", sub: "Modified cross-collar" },
+      { name: "Loop choke", sub: "Collar drag / guard" },
+      { name: "Von flue", sub: "Counter to guillotine" },
+      { name: "Peruvian necktie", sub: "Head & arm + rear leg" },
+      { name: "Twister", sub: "Spinal + choke (wrestling base)" },
+      { name: "Japanese necktie", sub: "Top turtle" },
+      { name: "Paper cutter", sub: "Gi lapel + collar" },
+      { name: "North-south choke", sub: "Head-to-head NS position" },
+      { name: "Arm triangle", sub: "Head & arm squeeze" },
+    ]
+  },
+  {
+    id: "submissions-joints",
+    label: "Joint locks",
+    color: "#854F0B",
+    bg: "#FAEEDA",
+    dot: "#EF9F27",
+    items: [
+      { name: "Armbar", sub: "Juji gatame — elbow hyperext." },
+      { name: "Kimura", sub: "Figure-4 shoulder internal rot." },
+      { name: "Americana", sub: "Figure-4 shoulder external rot." },
+      { name: "Omoplata", sub: "Shoulder from guard" },
+      { name: "Straight armlock", sub: "Ude garami variant" },
+      { name: "Wristlock", sub: "Kote gaeshi" },
+      { name: "Heel hook", sub: "Inside / outside — knee rotation" },
+      { name: "Kneebar", sub: "Knee hyperextension" },
+      { name: "Calf slicer", sub: "Bicep / calf crush" },
+      { name: "Toehold", sub: "Foot rotation" },
+      { name: "Ankle lock", sub: "Straight Achilles" },
+      { name: "Estima lock", sub: "Top-foot pressure" },
+      { name: "Gogoplata", sub: "Shin choke from guard" },
+      { name: "Bicep slicer", sub: "Arm crush" },
+      { name: "Shoulder lock", sub: "Tarikoplata / mounted omoplata" },
+    ]
+  },
+  {
+    id: "positions-top",
+    label: "Top positions",
+    color: "#0C447C",
+    bg: "#E6F1FB",
+    dot: "#378ADD",
+    items: [
+      { name: "Mount", sub: "High / low / technical mount" },
+      { name: "Side control", sub: "100 kg / kesa gatame / reverse" },
+      { name: "Back mount", sub: "Seatbelt — hooks / body triangle" },
+      { name: "North-south", sub: "Head-to-toes top" },
+      { name: "Knee on belly", sub: "KOB — transitional control" },
+      { name: "Rear mount", sub: "Back without hooks (turtle)" },
+      { name: "Crucifix", sub: "Turtle — both arms trapped" },
+      { name: "Quarter guard pass", sub: "Leg trapped top" },
+      { name: "50/50 (top)", sub: "Leg entanglement top" },
+    ]
+  },
+  {
+    id: "positions-guard",
+    label: "Guard (bottom)",
+    color: "#085041",
+    bg: "#E1F5EE",
+    dot: "#1D9E75",
+    items: [
+      { name: "Closed guard", sub: "Legs locked behind back" },
+      { name: "Open guard", sub: "Legs unlocked, active frames" },
+      { name: "Half guard", sub: "One leg trapped" },
+      { name: "Butterfly guard", sub: "Hooks under thighs" },
+      { name: "X-guard", sub: "Two underhook sweeping platform" },
+      { name: "Spider guard", sub: "Gi — sleeve + foot control" },
+      { name: "Lasso guard", sub: "Gi — sleeve wrapped around leg" },
+      { name: "De La Riva", sub: "Outside hook on lead leg" },
+      { name: "Reverse DLR", sub: "Inside hook variant" },
+      { name: "Single leg X", sub: "SLX — ashi garami" },
+      { name: "Rubber guard", sub: "High guard / mission control" },
+      { name: "Worm guard", sub: "Gi — lapel through legs" },
+      { name: "Donkey guard", sub: "Inverted / upside-down guard" },
+      { name: "Z-guard", sub: "Knee shield half guard" },
+      { name: "Deep half guard", sub: "Leg underhook from half" },
+      { name: "Sit-up guard", sub: "Active upright half guard" },
+      { name: "Lockdown", sub: "Eddie Bravo half guard control" },
+      { name: "93 guard", sub: "Collar sleeve sit-up guard" },
+      { name: "Tornado guard", sub: "Inverted + omoplata threat" },
+      { name: "Octopus guard", sub: "Back-take guard system" },
+    ]
+  },
+  {
+    id: "leg-entanglements",
+    label: "Leg entanglements",
+    color: "#3C3489",
+    bg: "#EEEDFE",
+    dot: "#7F77DD",
+    items: [
+      { name: "Ashi garami", sub: "Single-leg triangle (reaping entry)" },
+      { name: "Outside ashi", sub: "Non-reaping leg control" },
+      { name: "50/50", sub: "Both legs entangled, equal position" },
+      { name: "Inside heel hook", sub: "IHH — from ashi" },
+      { name: "Outside heel hook", sub: "OHH — knee bar to heel" },
+      { name: "Saddle / 411", sub: "Double inside leg entangle" },
+      { name: "Honey hole", sub: "Inside heel hook entry position" },
+      { name: "Truck", sub: "Twister leg + back control" },
+    ]
+  },
+  {
+    id: "takedowns",
+    label: "Takedowns & throws",
+    color: "#3B6D11",
+    bg: "#EAF3DE",
+    dot: "#639922",
+    items: [
+      { name: "Double leg", sub: "Shoot — both legs" },
+      { name: "Single leg", sub: "Shoot — one leg, various finishes" },
+      { name: "High crotch", sub: "Inside single leg to double" },
+      { name: "Snap down", sub: "Head snap + front headlock" },
+      { name: "Fireman's carry", sub: "Arm drag + shoulder throw" },
+      { name: "O-goshi", sub: "Hip throw" },
+      { name: "Osoto gari", sub: "Outside leg reap" },
+      { name: "Ouchi gari", sub: "Inside leg reap" },
+      { name: "Seoi nage", sub: "Shoulder / arm throw" },
+      { name: "Uchi mata", sub: "Inner thigh throw" },
+      { name: "Tomoe nage", sub: "Stomach / sacrifice throw" },
+      { name: "Sumi gaeshi", sub: "Corner / sacrifice throw" },
+      { name: "Yoko tomoe", sub: "Side sacrifice" },
+      { name: "Tai otoshi", sub: "Body drop throw" },
+      { name: "Arm drag", sub: "Control to back or single" },
+      { name: "Kouchi gari", sub: "Small inside trip" },
+      { name: "Harai goshi", sub: "Sweeping hip throw" },
+    ]
+  },
+  {
+    id: "sweeps",
+    label: "Sweeps & reversals",
+    color: "#534AB7",
+    bg: "#EEEDFE",
+    dot: "#7F77DD",
+    items: [
+      { name: "Hip bump sweep", sub: "Closed guard — sit up" },
+      { name: "Scissor sweep", sub: "Closed guard — leg scissor" },
+      { name: "Flower / pendulum", sub: "Closed guard — hook kick" },
+      { name: "Tripod sweep", sub: "Open guard — foot on hip" },
+      { name: "Sickle sweep", sub: "Hook behind ankle" },
+      { name: "Overhead sweep", sub: "Tuck & roll from guard" },
+      { name: "Balloon sweep", sub: "Foot on hip — push up" },
+      { name: "Butterfly sweep", sub: "Hook + underhook lift" },
+      { name: "Elevator sweep", sub: "Butterfly single hook" },
+      { name: "Homer Simpson", sub: "Knee shield half — push" },
+      { name: "Waiter sweep", sub: "Half guard leg lift" },
+      { name: "Electric chair", sub: "Deep half — leg crank" },
+      { name: "X-guard sweep", sub: "Tilt + leg push combos" },
+      { name: "Berimbolo", sub: "DLR invert to back take" },
+      { name: "Kiss of the dragon", sub: "Invert back take counter" },
+    ]
+  },
+  {
+    id: "guard-passes",
+    label: "Guard passes",
+    color: "#185FA5",
+    bg: "#E6F1FB",
+    dot: "#378ADD",
+    items: [
+      { name: "Torreando", sub: "Bullfighter — leg push" },
+      { name: "Stack pass", sub: "Stack legs to head" },
+      { name: "Knee slice", sub: "Knee through guard" },
+      { name: "Over-under pass", sub: "One arm over, one under" },
+      { name: "Double under pass", sub: "Stack both legs over shoulder" },
+      { name: "Leg drag", sub: "Pull legs past, chest down" },
+      { name: "Smash pass", sub: "Body weight / pressure pass" },
+      { name: "Long step / headquarters", sub: "HQ pass to side control" },
+      { name: "Headquarters", sub: "Sitting half guard management" },
+      { name: "Tilt pass", sub: "Half guard — hip tilt" },
+      { name: "Headquarters to X-pass", sub: "HQ transition" },
+      { name: "Lasso break", sub: "Gi — sleeve strip + pass" },
+      { name: "Spider break pass", sub: "Gi — foot strip + knee slice" },
+      { name: "Cartwheel pass", sub: "Invert over guard" },
+      { name: "Caio Terra pass", sub: "Compact leg drag system" },
+    ]
+  },
+  {
+    id: "escapes",
+    label: "Escapes & recoveries",
+    color: "#5F5E5A",
+    bg: "#F1EFE8",
+    dot: "#888780",
+    items: [
+      { name: "Upa / bridge & roll", sub: "Escape from mount" },
+      { name: "Elbow-knee escape", sub: "Shrimp to guard re-guard" },
+      { name: "Granby roll", sub: "Invert escape — back / turtle" },
+      { name: "Stand-up in base", sub: "Posture escape from guard" },
+      { name: "Side control escape", sub: "Frame + shrimp to guard" },
+      { name: "Sit-out / switch", sub: "Turtle escape — wrestling" },
+      { name: "Hitchhiker", sub: "Armbar escape — roll out" },
+      { name: "Stack armbar escape", sub: "Posture up + stack" },
+      { name: "Leg entangle escape", sub: "Knee pull / turn to face" },
+      { name: "Back escape", sub: "Seat belt strip + hip escape" },
+    ]
+  },
+  {
+    id: "styles",
+    label: "Styles & systems",
+    color: "#712B13",
+    bg: "#FAECE7",
+    dot: "#D85A30",
+    items: [
+      { name: "Gracie / traditional BJJ", sub: "Self-defense base, closed guard" },
+      { name: "Sport BJJ (IBJJF)", sub: "Competition rules, gi-focused" },
+      { name: "No-gi / submission wrestling", sub: "ADCC rules emphasis" },
+      { name: "10th Planet system", sub: "Eddie Bravo — rubber guard, lockdown" },
+      { name: "Leg lock system (Danaher)", sub: "RDLR, ashi, enter the system" },
+      { name: "Berimbolo / modern DLR", sub: "Mendes Bros / Miyao style" },
+      { name: "Dogfight / WT half", sub: "Wrestling-based top game" },
+      { name: "50/50 game", sub: "Heel hook exchange emphasis" },
+      { name: "Passing-focused", sub: "Pressure / top game specialist" },
+      { name: "Open guard specialist", sub: "Many guard layers + sweeps" },
+      { name: "Wrestling-heavy BJJ", sub: "Takedowns + top pressure" },
+      { name: "Judo base BJJ", sub: "Throws + ground transitions" },
+    ]
+  },
+];
+
+const ALL = "All";
+let activeTab = ALL;
+
+function getCategories() {
+  return [ALL, ...data.map(d => d.label)];
+}
+
+function getTotalCount() {
+  return data.reduce((sum, s) => sum + s.items.length, 0);
+}
+
+function renderTabs() {
+  const tabsEl = document.getElementById('tabs');
+  const cats = getCategories();
+  tabsEl.innerHTML = cats.map(c => 
+    `<button class="tab ${c === activeTab ? 'active' : ''}" onclick="setTab('${c}')">${c}</button>`
+  ).join('');
+}
+
+function setTab(t) {
+  activeTab = t;
+  document.getElementById('search').value = '';
+  render();
+}
+
+function render() {
+  renderTabs();
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  const contentEl = document.getElementById('content');
+  const statsEl = document.getElementById('stats');
+
+  let sections = data;
+  if (activeTab !== ALL) {
+    sections = data.filter(d => d.label === activeTab);
+  }
+
+  if (q) {
+    sections = sections.map(s => ({
+      ...s,
+      items: s.items.filter(i => 
+        i.name.toLowerCase().includes(q) || (i.sub && i.sub.toLowerCase().includes(q))
+      )
+    })).filter(s => s.items.length > 0);
+  }
+
+  const totalShown = sections.reduce((sum, s) => sum + s.items.length, 0);
+  statsEl.innerHTML = `<span class="stat"><strong>${totalShown}</strong> techniques shown</span><span class="stat"><strong>${getTotalCount()}</strong> total in database</span>`;
+
+  if (sections.length === 0 || totalShown === 0) {
+    contentEl.innerHTML = `<div class="no-results">No results for "${q}"</div>`;
+    return;
+  }
+
+  contentEl.innerHTML = sections.map(section => `
+    <div class="section">
+      <div class="section-header">
+        <span class="section-title">${section.label}</span>
+        <span class="section-badge" style="background:${section.bg};color:${section.color}">${section.items.length}</span>
+      </div>
+      <div class="items-grid">
+        ${section.items.map(item => `
+          <div class="item" onclick="sendPrompt('Explain ${item.name} in BJJ — technique breakdown, setups, and common mistakes')">
+            <div class="item-dot" style="background:${section.dot}"></div>
+            <div>
+              <div class="item-name">${item.name}</div>
+              ${item.sub ? `<div class="item-sub">${item.sub}</div>` : ''}
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+render();
+</script>
